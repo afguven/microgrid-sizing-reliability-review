@@ -1,0 +1,31 @@
+inputs,cap_percent,annual_USD,realized_loss_percent,renewable_percent,emissions_kg_year,group
+Actual,0,65479,0,100,1419,Common
+Actual,1,62038,0.995,96.11,1686,Common
+Actual,2,58092,1.9989,91,2203,Common
+Actual,3,53851,2.9984,82.49,3092,Common
+Actual,4,49694,3.9669,67.9,4696,Common
+Load,0,58580,0,100,1160,Common
+Load,1,55252,0.9898,95.84,1604,Common
+Load,2,49762,1.9997,86.57,2483,Common
+Load,3,45196,2.9937,68.56,4399,Common
+Load,4,42696,3.9559,63.28,4728,Common
+Load + solar,0,55882,0,100,1111,Common
+Load + solar,1,50991,0.9937,93.46,1768,Common
+Load + solar,2,45285,1.9862,73.25,3976,Common
+Load + solar,3,40798,2.9923,63.27,4632,Common
+Load + solar,4,39384,3.9985,57.65,5018,Common
+Load + wind,0,58410,0,100,1153,Common
+Load + wind,1,54793,0.9727,95.84,1586,Common
+Load + wind,2,49656,1.9653,85.99,2526,Common
+Load + wind,3,44421,2.9984,68.17,4440,Common
+Load + wind,4,42658,3.9037,63.38,4701,Common
+Load + temperature,0,58454,0,100,1150,Common
+Load + temperature,1,54701,0.9808,95.65,1589,Common
+Load + temperature,2,49542,1.9853,86.02,2508,Common
+Load + temperature,3,44448,2.9973,67.9,4431,Common
+Load + temperature,4,42637,3.6911,62.99,4731,Common
+Load + all,0,60888,0,100,1212,Common
+Load + all,1,58035,0.9807,95.45,1688,Common
+Load + all,2,52881,1.9859,88.63,2384,Common
+Load + all,3,48314,2.9973,77.53,3526,Common
+Load + all,4,44791,3.9634,65.76,4680,Common

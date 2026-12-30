@@ -1,0 +1,7 @@
+LOLP1_ceiling_percent,candidate,cost_thousand_USD_year,emissions_source_tons_year,min_USD_per_ton,max_USD_per_ton
+0.015,Balanced A,345.2,29.5,0.0,4962.962962962963
+0.015,Balanced B,358.6,26.8,4962.962962962963,9250.0
+0.015,Emissions-Optimal,395.6,22.8,9250.0,
+0.020,Cost-Optimal,328.5,33.6,0.0,1932.4324324324325
+0.020,Balanced C,342.8,26.2,1932.4324324324325,15529.411764705883
+0.020,Emissions-Optimal,395.6,22.8,15529.411764705883,

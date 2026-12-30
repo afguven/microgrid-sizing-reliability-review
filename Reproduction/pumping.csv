@@ -1,0 +1,7 @@
+system,scenario,limit_percent,COE_USD_kWh,LCC_USD
+Water tanks,1,0,0.06,114939
+Water tanks,1,1,0.05,97434
+Battery,2,0,0.148,287300
+Battery,2,1,0.077,147822
+Mixed,3,0,0.087,168405
+Mixed,3,1,0.072,139630

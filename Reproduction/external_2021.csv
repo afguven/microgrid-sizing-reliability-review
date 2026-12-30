@@ -1,0 +1,16 @@
+table,system,cap_percent,REP_min,achieved_loss_percent,REP_percent,annual_USD,fuel_L_year
+5,PV/WT/battery/diesel,0,95,0.0000,95.6934,57509.31,5904.98
+5,PV/WT/battery/diesel,1,95,0.9681,95.0030,54785.71,3114.90
+5,PV/WT/battery/diesel,3,95,2.7791,95.0218,52379.78,3019.12
+5,PV/WT/battery/diesel,5,95,4.9996,96.3106,50156.67,1997.08
+5,PV/WT/battery/diesel,10,95,9.9964,95.9042,45262.78,2065.49
+6,PV/battery/diesel,0,95,0.0000,95.3355,65956.38,6514.16
+6,PV/battery/diesel,1,95,0.9916,95.1305,62036.54,3826.40
+6,PV/battery/diesel,3,95,2.9933,95.8761,60015.05,2501.55
+6,PV/battery/diesel,5,95,4.9882,95.4459,57013.72,2624.70
+6,PV/battery/diesel,10,95,9.9769,96.6659,51464.45,1783.51
+7,WT/battery/diesel,0,95,0.0000,95.0839,66739.79,7087.64
+7,WT/battery/diesel,1,95,0.9863,95.5823,64906.01,3119.06
+7,WT/battery/diesel,3,95,2.9907,95.3553,60910.55,3045.89
+7,WT/battery/diesel,5,95,4.9987,95.4106,57293.25,2948.32
+7,WT/battery/diesel,10,95,9.9981,96.2760,51640.03,1951.27

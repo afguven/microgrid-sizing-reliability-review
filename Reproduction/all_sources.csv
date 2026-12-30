@@ -1,0 +1,22 @@
+search_id,reference,map_id,source_location,variables,doi_url
+R26,1,F097,Tables 21–22 and Section 5.6.2,PDF pp. 37–39. Nine discrete costs agree. The two storage counts at 1% are reversed in the text relative to Table 22.,https://doi.org/10.1007/s44196-026-01206-1
+R18,8,F041,Tables 3–6,"Annual, net present and levelized costs. University repository article PDF. The review author coauthored this source.",https://doi.org/10.1016/j.prime.2025.101099
+R09,9,,Tables 3–5 and 7,Annual costs and achieved losses by configuration. Summaries of 25 runs kept separate. Publisher article.,https://doi.org/10.3389/fenrg.2024.1496070
+R32,10,F056,Tables 2–4,Publisher pre-proof. Six anomalous particle swarm rows in Table 2 also checked against indexed publisher text. Use Tables 3–4 for design costs.,https://doi.org/10.1016/j.ecmx.2026.102225
+R15,11,,Table 3,Life-cycle and unit costs. Achieved loss for six methods. Publisher PDF.,https://doi.org/10.1002/est2.70511
+R49,12,,Table 4 and first scenario discussion,"MOGWO target, reported loss and net present cost. Publisher PDF. Emissions objective excluded.",https://doi.org/10.1016/j.ecmx.2026.101562
+R03,13,,"Section 4.6, text on Fig. 22","Levelized electricity cost at 5%, 10% and 12%. Article text in public manuscript copy.",https://doi.org/10.1080/14786451.2023.2185866
+R19,14,,"Table 6, discussion in text",Life-cycle and unit costs. Publisher article. Percentage in the narrative conflicts with table arithmetic.,https://doi.org/10.3390/wevj17040180
+R25,7,,Sensitivity analysis,Publisher search excerpt. Approximately 0.01% versus 0.1% loss. Relative change only. Excluded from cost matrix.,https://doi.org/10.1016/j.clet.2025.101101
+U25,15,,Table 5,"Table 5. Three systems. Four actual rows per system. Annual cost, fuel, loss and generation shares.",https://doi.org/10.1049/rpg2.70094
+U10,16,,Discussion of Table 3,Table 3 discussion. Three explicit annual costs for one method.,https://doi.org/10.1109/ACCESS.2024.3474184
+U16,17,,"Table 10, Table 11, Table 12",Tables 10–12. Two methods by three sites. Net present and unit costs.,https://doi.org/10.1016/j.enconman.2023.116995
+U33,18,,Sections 6.6 and 6.7,Sections 6.6–6.7. Use explicit POA amounts. Never infer prices from reported percentages.,https://doi.org/10.3390/en17164194
+U47,19,,Table 6,Table 6. Five named runs. Keep reported trade-off points apart from commanded limits.,https://doi.org/10.3390/en16010096
+U62,20,,Table 8,Table 8. Two Pareto designs. Omit the ideal reference.,https://doi.org/10.3390/electricity7020036
+U68,21,,Table 5,"Table 5. Five published designs with prices, emissions, share and achieved loss.",https://doi.org/10.18686/cest635
+U02,22,,Table 8,Table 8 indexed text. Three cost entries. Prose conflict. Diagnostic only.,https://doi.org/10.1016/j.heliyon.2023.e22828
+V36,23,,Tables 6–9,Twenty selected points per method across four methods. Tables 6–9.,https://doi.org/10.3390/en15103579
+V40,24,,Tables 9–14,Three selected objective extremes in each of six site and storage groups. Tables 9–14.,https://doi.org/10.1016/j.ijhydene.2025.03.006
+V63,25,,Table 14,Five representative multi-objective designs with one reference point. Table 14.,https://doi.org/10.1038/s41598-026-67945-5
+V106,26,,Section 4.3.2,Three off-grid storage scenarios with two cost measures at two limits. Section 4.3.2.,https://doi.org/10.1007/s10668-025-06949-z

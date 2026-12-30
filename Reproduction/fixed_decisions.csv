@@ -1,0 +1,6 @@
+id,decision,reason
+F008,No addition,Objective and reliability terms found. A matched pair of numerical costs was not established.
+F023,No addition,Zero-loss annual costs compare different hardware. A second matched level was not established.
+F111,Scope,Charging and swapping operations rather than sizing a renewable supply.
+F145,No addition,Comparison of two algorithms. Costed levels under a single method not established.
+F153,Scope,PV parameter estimation rather than supply sizing.

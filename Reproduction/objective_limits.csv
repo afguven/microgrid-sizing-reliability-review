@@ -1,0 +1,21 @@
+record,table,loss_ceiling_percent,third_ceiling,count,choice,cost,unit
+V40,9,2,,1,Loss,11435.06,USD/year
+V40,9,5,,3,Cost,5129.25,USD/year
+V40,9,5,1,1,Waste,10586.14,USD/year
+V40,10,2,,1,Loss,15417.91,USD/year
+V40,10,5,,3,Cost,5031.17,USD/year
+V40,10,5,1,1,Waste,7945.56,USD/year
+V40,11,2,,1,Loss,11533.57,USD/year
+V40,11,5,,3,Cost,5128.30,USD/year
+V40,11,5,1,1,Waste,10696.06,USD/year
+V40,12,2,,1,Loss,14346.29,USD/year
+V40,12,5,,3,Cost,5151.63,USD/year
+V40,12,5,1,2,Cost,5151.63,USD/year
+V40,13,2,,1,Loss,13589.69,USD/year
+V40,13,5,,3,Cost,5614.62,USD/year
+V40,13,5,1,1,Waste,11000.09,USD/year
+V40,14,2,,1,Loss,16928.69,USD/year
+V40,14,5,,3,Cost,5821.96,USD/year
+V40,14,5,1,1,Waste,12789.41,USD/year
+V63,14,0.015,,4,Balanced A,345.2,thousand_USD/year
+V63,14,0.015,25,1,Emissions-Optimal,395.6,thousand_USD/year

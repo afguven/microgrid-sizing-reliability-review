@@ -1,0 +1,7 @@
+minimum_share,n_eligible,candidate,USD_kWh,loss_percent,tonnes_CO2_year,renewable_percent
+0,4,S2,0.167,2.0,113.4,86.9
+80,4,S2,0.167,2.0,113.4,86.9
+85,4,S2,0.167,2.0,113.4,86.9
+90,1,S4,0.173,1.7,66.2,91.8
+95,0,,,,,
+100,0,,,,,

@@ -1,0 +1,9 @@
+loss_ceiling_percent,indicator,eligible,min_USD_kWh
+28,none,23,0.214
+28,printed_RE,18,0.249
+28,reconstructed_RF,18,0.249
+28,generation_share,21,0.245
+30,none,49,0.151
+30,printed_RE,18,0.249
+30,reconstructed_RF,18,0.249
+30,generation_share,23,0.241

@@ -1,0 +1,4 @@
+system,minimum_gap,mean_gap,se_positive_one,se_zero,se_negative_one
+PV/wind/battery/diesel,9.0,963.0,274.2,428.11778753048793,539.8
+PV/battery/diesel,0.0,216.0,139.4,139.80057224489462,140.2
+PV/wind/diesel,1.0,1436.0,897.3399999999999,897.4000020057945,897.46

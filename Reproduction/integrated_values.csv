@@ -1,0 +1,369 @@
+record,system,method,metric,unit,loss_level_percent,cost,locator,setting_type,note
+R26,Discrete hydrogen system,Harris Hawks,Annual cost,USD/year,0,9661,Table 22 and Section 5.6.2,source setting,See sources.csv
+R26,Discrete hydrogen system,Harris Hawks,Annual cost,USD/year,0.5,17952,Table 22 and Section 5.6.2,source setting,See sources.csv
+R26,Discrete hydrogen system,Harris Hawks,Annual cost,USD/year,1,17952,Table 22 and Section 5.6.2,source setting,See sources.csv
+R26,Discrete hydrogen system,CDO,Annual cost,USD/year,0,11691,Table 22 and Section 5.6.2,source setting,See sources.csv
+R26,Discrete hydrogen system,CDO,Annual cost,USD/year,0.5,11219,Table 22 and Section 5.6.2,source setting,See sources.csv
+R26,Discrete hydrogen system,CDO,Annual cost,USD/year,1,9190,Table 22 and Section 5.6.2,source setting,See sources.csv
+R26,Discrete hydrogen system,INFO,Annual cost,USD/year,0,13444,Table 22 and Section 5.6.2,source setting,See sources.csv
+R26,Discrete hydrogen system,INFO,Annual cost,USD/year,0.5,13204,Table 22 and Section 5.6.2,source setting,See sources.csv
+R26,Discrete hydrogen system,INFO,Annual cost,USD/year,1,10202,Table 22 and Section 5.6.2,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Levelized cost,USD/kWh,0.5,0.1443,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Levelized cost,USD/kWh,2,0.1427,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Levelized cost,USD/kWh,5,0.1395,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Levelized cost,USD/kWh,10,0.1342,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Net present cost,USD,0.5,3508500,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Net present cost,USD,2,3472100,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Net present cost,USD,5,3392000,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Net present cost,USD,10,3254200,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Annual cost,USD/year,0.5,314260,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Annual cost,USD/year,2,310780,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Annual cost,USD/year,5,303820,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,MFOA,Annual cost,USD/year,10,292140,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Levelized cost,USD/kWh,0.5,0.1443,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Levelized cost,USD/kWh,2,0.1427,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Levelized cost,USD/kWh,5,0.1395,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Levelized cost,USD/kWh,10,0.1342,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Net present cost,USD,0.5,3505400,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Net present cost,USD,2,3470000,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Net present cost,USD,5,3390300,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Net present cost,USD,10,3287600,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Annual cost,USD/year,0.5,314270,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Annual cost,USD/year,2,310790,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Annual cost,USD/year,5,303830,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,WOA,Annual cost,USD/year,10,292220,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Levelized cost,USD/kWh,0.5,0.1444,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Levelized cost,USD/kWh,2,0.1428,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Levelized cost,USD/kWh,5,0.1396,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Levelized cost,USD/kWh,10,0.1342,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Net present cost,USD,0.5,3525600,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Net present cost,USD,2,3415500,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Net present cost,USD,5,3434400,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Net present cost,USD,10,3267000,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Annual cost,USD/year,0.5,314430,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Annual cost,USD/year,2,310920,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Annual cost,USD/year,5,303980,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,FPA,Annual cost,USD/year,10,292260,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,GA,Levelized cost,USD/kWh,0.5,0.1443,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,GA,Levelized cost,USD/kWh,2,0.1427,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,GA,Levelized cost,USD/kWh,5,0.1395,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,GA,Levelized cost,USD/kWh,10,0.1342,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,GA,Net present cost,USD,0.5,3525500,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,GA,Net present cost,USD,2,3483900,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,GA,Net present cost,USD,5,3415800,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,GA,Net present cost,USD,10,3281300,Table 6,source setting,See sources.csv
+R18,Grid-connected campus,GA,Annual cost,USD/year,0.5,314330,Table 3,source setting,See sources.csv
+R18,Grid-connected campus,GA,Annual cost,USD/year,2,310850,Table 4,source setting,See sources.csv
+R18,Grid-connected campus,GA,Annual cost,USD/year,5,303860,Table 5,source setting,See sources.csv
+R18,Grid-connected campus,GA,Annual cost,USD/year,10,292160,Table 6,source setting,See sources.csv
+R09,PV/wind/battery/diesel,Coati,Annual cost,USD/year,0,24482,Table 3,source setting,See sources.csv
+R09,PV/wind/battery/diesel,Coati,Annual cost,USD/year,1,23464,Table 3,source setting,See sources.csv
+R09,PV/wind/battery/diesel,Hippopotamus,Annual cost,USD/year,0,24473,Table 3,source setting,See sources.csv
+R09,PV/wind/battery/diesel,Hippopotamus,Annual cost,USD/year,1,23333,Table 3,source setting,See sources.csv
+R09,PV/battery/diesel,Coati,Annual cost,USD/year,0,35848,Table 4,source setting,See sources.csv
+R09,PV/battery/diesel,Coati,Annual cost,USD/year,1,34714,Table 4,source setting,See sources.csv
+R09,PV/battery/diesel,Hippopotamus,Annual cost,USD/year,0,35848,Table 4,source setting,See sources.csv
+R09,PV/battery/diesel,Hippopotamus,Annual cost,USD/year,1,34650,Table 4,source setting,See sources.csv
+R09,PV/wind/diesel,Coati,Annual cost,USD/year,0,26271,Table 5,source setting,See sources.csv
+R09,PV/wind/diesel,Coati,Annual cost,USD/year,1,25045,Table 5,source setting,See sources.csv
+R09,PV/wind/diesel,Hippopotamus,Annual cost,USD/year,0,26270,Table 5,source setting,See sources.csv
+R09,PV/wind/diesel,Hippopotamus,Annual cost,USD/year,1,24956,Table 5,source setting,See sources.csv
+R32,Actual,H-HS-SA,Annual cost,USD/year,0,65479,Table 4,source setting,See sources.csv
+R32,Actual,H-HS-SA,Annual cost,USD/year,1,62038,Table 4,source setting,See sources.csv
+R32,Actual,H-HS-SA,Annual cost,USD/year,2,58092,Table 4,source setting,See sources.csv
+R32,Actual,H-HS-SA,Annual cost,USD/year,3,53851,Table 4,source setting,See sources.csv
+R32,Actual,H-HS-SA,Annual cost,USD/year,4,49694,Table 4,source setting,See sources.csv
+R32,Load,H-HS-SA,Annual cost,USD/year,0,58580,Table 4,source setting,See sources.csv
+R32,Load,H-HS-SA,Annual cost,USD/year,1,55252,Table 4,source setting,See sources.csv
+R32,Load,H-HS-SA,Annual cost,USD/year,2,49762,Table 4,source setting,See sources.csv
+R32,Load,H-HS-SA,Annual cost,USD/year,3,45196,Table 4,source setting,See sources.csv
+R32,Load,H-HS-SA,Annual cost,USD/year,4,42696,Table 4,source setting,See sources.csv
+R32,Load + solar,H-HS-SA,Annual cost,USD/year,0,55882,Table 4,source setting,See sources.csv
+R32,Load + solar,H-HS-SA,Annual cost,USD/year,1,50991,Table 4,source setting,See sources.csv
+R32,Load + solar,H-HS-SA,Annual cost,USD/year,2,45285,Table 4,source setting,See sources.csv
+R32,Load + solar,H-HS-SA,Annual cost,USD/year,3,40798,Table 4,source setting,See sources.csv
+R32,Load + solar,H-HS-SA,Annual cost,USD/year,4,39384,Table 4,source setting,See sources.csv
+R32,Load + wind,H-HS-SA,Annual cost,USD/year,0,58410,Table 4,source setting,See sources.csv
+R32,Load + wind,H-HS-SA,Annual cost,USD/year,1,54793,Table 4,source setting,See sources.csv
+R32,Load + wind,H-HS-SA,Annual cost,USD/year,2,49656,Table 4,source setting,See sources.csv
+R32,Load + wind,H-HS-SA,Annual cost,USD/year,3,44421,Table 4,source setting,See sources.csv
+R32,Load + wind,H-HS-SA,Annual cost,USD/year,4,42658,Table 4,source setting,See sources.csv
+R32,Load + temperature,H-HS-SA,Annual cost,USD/year,0,58454,Table 4,source setting,See sources.csv
+R32,Load + temperature,H-HS-SA,Annual cost,USD/year,1,54701,Table 4,source setting,See sources.csv
+R32,Load + temperature,H-HS-SA,Annual cost,USD/year,2,49542,Table 4,source setting,See sources.csv
+R32,Load + temperature,H-HS-SA,Annual cost,USD/year,3,44448,Table 4,source setting,See sources.csv
+R32,Load + temperature,H-HS-SA,Annual cost,USD/year,4,42637,Table 4,source setting,See sources.csv
+R32,Load + all,H-HS-SA,Annual cost,USD/year,0,60888,Table 4,source setting,See sources.csv
+R32,Load + all,H-HS-SA,Annual cost,USD/year,1,58035,Table 4,source setting,See sources.csv
+R32,Load + all,H-HS-SA,Annual cost,USD/year,2,52881,Table 4,source setting,See sources.csv
+R32,Load + all,H-HS-SA,Annual cost,USD/year,3,48314,Table 4,source setting,See sources.csv
+R32,Load + all,H-HS-SA,Annual cost,USD/year,4,44791,Table 4,source setting,See sources.csv
+R03,Desalination,Salp swarm,Levelized cost,USD/kWh,5,0.173,"Section 4.6, discussion of Fig. 22",source setting,See sources.csv
+R03,Desalination,Salp swarm,Levelized cost,USD/kWh,10,0.17,"Section 4.6, discussion of Fig. 22",source setting,See sources.csv
+R03,Desalination,Salp swarm,Levelized cost,USD/kWh,12,0.169,"Section 4.6, discussion of Fig. 22",source setting,See sources.csv
+R19,Microgrid,PSO-GWO,Life-cycle cost,million USD,0,2.146,Table 6,source setting,See sources.csv
+R19,Microgrid,PSO-GWO,Life-cycle cost,million USD,1,2.024,Table 6,source setting,See sources.csv
+R19,Microgrid,PSO-GWO,Life-cycle cost,million USD,3,1.905,Table 6,source setting,See sources.csv
+R19,Microgrid,PSO-GWO,Life-cycle cost,million USD,5,1.818,Table 6,source setting,See sources.csv
+R19,Microgrid,PSO-GWO,Unit cost,USD/kWh,0,0.1125,Table 6,source setting,See sources.csv
+R19,Microgrid,PSO-GWO,Unit cost,USD/kWh,1,0.1058,Table 6,source setting,See sources.csv
+R19,Microgrid,PSO-GWO,Unit cost,USD/kWh,3,0.1142,Table 6,source setting,See sources.csv
+R19,Microgrid,PSO-GWO,Unit cost,USD/kWh,5,0.1111,Table 6,source setting,See sources.csv
+R15,Pumped hydro,PSO,Life-cycle cost,USD,0,5691231.74,Table 3,source setting,See sources.csv
+R15,Pumped hydro,PSO,Life-cycle cost,USD,5,5458271.65,Table 3,source setting,See sources.csv
+R15,Pumped hydro,PSO,Unit cost,USD/kWh,0,0.2128,Table 3,source setting,See sources.csv
+R15,Pumped hydro,PSO,Unit cost,USD/kWh,5,0.2041,Table 3,source setting,See sources.csv
+R15,Pumped hydro,DE,Life-cycle cost,USD,0,5691231.74,Table 3,source setting,See sources.csv
+R15,Pumped hydro,DE,Life-cycle cost,USD,5,5458271.65,Table 3,source setting,See sources.csv
+R15,Pumped hydro,DE,Unit cost,USD/kWh,0,0.2128,Table 3,source setting,See sources.csv
+R15,Pumped hydro,DE,Unit cost,USD/kWh,5,0.2041,Table 3,source setting,See sources.csv
+R15,Pumped hydro,GWO,Life-cycle cost,USD,0,5691231.74,Table 3,source setting,See sources.csv
+R15,Pumped hydro,GWO,Life-cycle cost,USD,5,5458271.65,Table 3,source setting,See sources.csv
+R15,Pumped hydro,GWO,Unit cost,USD/kWh,0,0.2128,Table 3,source setting,See sources.csv
+R15,Pumped hydro,GWO,Unit cost,USD/kWh,5,0.2042,Table 3,source setting,See sources.csv
+R15,Pumped hydro,SCA,Life-cycle cost,USD,0,5758999.72,Table 3,source setting,See sources.csv
+R15,Pumped hydro,SCA,Life-cycle cost,USD,5,5503857.19,Table 3,source setting,See sources.csv
+R15,Pumped hydro,SCA,Unit cost,USD/kWh,0,0.2153,Table 3,source setting,See sources.csv
+R15,Pumped hydro,SCA,Unit cost,USD/kWh,5,0.2058,Table 3,source setting,See sources.csv
+R15,Pumped hydro,WOA,Life-cycle cost,USD,0,5831160.15,Table 3,source setting,See sources.csv
+R15,Pumped hydro,WOA,Life-cycle cost,USD,5,5495008,Table 3,source setting,See sources.csv
+R15,Pumped hydro,WOA,Unit cost,USD/kWh,0,0.218,Table 3,source setting,See sources.csv
+R15,Pumped hydro,WOA,Unit cost,USD/kWh,5,0.2055,Table 3,source setting,See sources.csv
+R15,Pumped hydro,MFO,Life-cycle cost,USD,0,5691231.74,Table 3,source setting,See sources.csv
+R15,Pumped hydro,MFO,Life-cycle cost,USD,5,5458271.65,Table 3,source setting,See sources.csv
+R15,Pumped hydro,MFO,Unit cost,USD/kWh,0,0.2128,Table 3,source setting,See sources.csv
+R15,Pumped hydro,MFO,Unit cost,USD/kWh,5,0.2041,Table 3,source setting,See sources.csv
+R49,PV/diesel,MOGWO,Net present cost,USD,0,525981.862,"Table 4, first scenario",source setting,See sources.csv
+R49,PV/diesel,MOGWO,Net present cost,USD,1,500477.596,"Table 4, first scenario",source setting,See sources.csv
+R49,PV/diesel,MOGWO,Net present cost,USD,2,463241.4896,"Table 4, first scenario",source setting,See sources.csv
+R49,PV/diesel,MOGWO,Net present cost,USD,5,411875.7123,"Table 4, first scenario",source setting,See sources.csv
+R49,PV/diesel,MOGWO,Net present cost,USD,10,364299.0561,"Table 4, first scenario",source setting,See sources.csv
+U10,PV-wind-battery,EOBMGO,Annual cost,USD/year,0,36858,Discussion of Table 3,limit,Continuous equipment values
+U10,PV-wind-battery,EOBMGO,Annual cost,USD/year,0.5,36155,Discussion of Table 3,limit,Continuous equipment values
+U10,PV-wind-battery,EOBMGO,Annual cost,USD/year,1,35742,Discussion of Table 3,limit,Continuous equipment values
+U25,PV/WT/battery/diesel,MPSO,Annual cost,USD/year,0,4740.05,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,PV/WT/battery/diesel,MPSO,Annual cost,USD/year,1,3475.11,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,PV/WT/battery/diesel,MPSO,Annual cost,USD/year,2,3250.57,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,PV/WT/battery/diesel,MPSO,Annual cost,USD/year,5,3100.52,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,PV/battery/diesel,MPSO,Annual cost,USD/year,0,4957.49,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,PV/battery/diesel,MPSO,Annual cost,USD/year,1,3974.50,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,PV/battery/diesel,MPSO,Annual cost,USD/year,2,3703.53,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,PV/battery/diesel,MPSO,Annual cost,USD/year,5,3335.52,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,WT/battery/diesel,MPSO,Annual cost,USD/year,0,7001.82,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,WT/battery/diesel,MPSO,Annual cost,USD/year,1,4043.46,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,WT/battery/diesel,MPSO,Annual cost,USD/year,2,3804.56,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U25,WT/battery/diesel,MPSO,Annual cost,USD/year,5,3688.87,Table 5,limit,"Only body rows, no imputation at 3 or 4%"
+U02,PV-wind-fuel cell,Improved Al-Biruni,Total cost,million USD,0.5,5.26,Table 8,stated level,Indexed table conflicts with narrative. Diagnostic only.
+U02,PV-wind-fuel cell,Improved Al-Biruni,Total cost,million USD,1,4.21,Table 8,stated level,Indexed table conflicts with narrative. Diagnostic only.
+U02,PV-wind-fuel cell,Improved Al-Biruni,Total cost,million USD,2,4.8,Table 8,stated level,Indexed table conflicts with narrative. Diagnostic only.
+U16,Ahmedabad,MSSA,Net present cost,USD,0,222762.80,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,MSSA,Levelized cost,USD/kWh,0,0.023,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,SSA,Net present cost,USD,0,231671.75,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,SSA,Levelized cost,USD/kWh,0,0.035,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,MSSA,Net present cost,USD,1,220198.70,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,MSSA,Levelized cost,USD/kWh,1,0.021,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,SSA,Net present cost,USD,1,225671.49,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,SSA,Levelized cost,USD/kWh,1,0.027,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,MSSA,Net present cost,USD,3,202719.39,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,MSSA,Levelized cost,USD/kWh,3,0.017,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,SSA,Net present cost,USD,3,207934.15,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,SSA,Levelized cost,USD/kWh,3,0.021,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,MSSA,Net present cost,USD,5,195617.49,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,MSSA,Levelized cost,USD/kWh,5,0.012,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,SSA,Net present cost,USD,5,198239.23,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Ahmedabad,SSA,Levelized cost,USD/kWh,5,0.018,Table 10,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,MSSA,Net present cost,USD,0,571110.70,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,MSSA,Levelized cost,USD/kWh,0,0.0468,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,SSA,Net present cost,USD,0,582279.36,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,SSA,Levelized cost,USD/kWh,0,0.0517,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,MSSA,Net present cost,USD,1,569184.61,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,MSSA,Levelized cost,USD/kWh,1,0.0381,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,SSA,Net present cost,USD,1,581719.16,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,SSA,Levelized cost,USD/kWh,1,0.0398,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,MSSA,Net present cost,USD,3,568814.29,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,MSSA,Levelized cost,USD/kWh,3,0.0317,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,SSA,Net present cost,USD,3,571827.46,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,SSA,Levelized cost,USD/kWh,3,0.0387,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,MSSA,Net present cost,USD,5,553617.38,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,MSSA,Levelized cost,USD/kWh,5,0.0284,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,SSA,Net present cost,USD,5,563927.40,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,Madurai,SSA,Levelized cost,USD/kWh,5,0.0315,Table 11,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,MSSA,Net present cost,USD,0,14853.63,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,MSSA,Levelized cost,USD/kWh,0,0.0051,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,SSA,Net present cost,USD,0,16671.75,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,SSA,Levelized cost,USD/kWh,0,0.0064,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,MSSA,Net present cost,USD,1,12198.45,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,MSSA,Levelized cost,USD/kWh,1,0.0042,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,SSA,Net present cost,USD,1,13645.44,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,SSA,Levelized cost,USD/kWh,1,0.0058,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,MSSA,Net present cost,USD,3,11729.39,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,MSSA,Levelized cost,USD/kWh,3,0.0038,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,SSA,Net present cost,USD,3,12784.47,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,SSA,Levelized cost,USD/kWh,3,0.0054,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,MSSA,Net present cost,USD,5,9384.18,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,MSSA,Levelized cost,USD/kWh,5,0.0019,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,SSA,Net present cost,USD,5,10469.37,Table 12,limit,Check baseline overlap with U33. No pooling.
+U16,New Delhi,SSA,Levelized cost,USD/kWh,5,0.0037,Table 12,limit,Check baseline overlap with U33. No pooling.
+U33,Surat,POA,Net present cost,USD,0,222762.8,Sections 6.6 and 6.7,limit,Explicit prices only. No interpolation at 3%. Check baseline overlap with U16.
+U33,Surat,POA,Net present cost,USD,5,138927.3,Sections 6.6 and 6.7,limit,Explicit prices only. No interpolation at 3%. Check baseline overlap with U16.
+U33,Surat,POA,Energy cost,USD/kWh,0,0.022,Sections 6.6 and 6.7,limit,Explicit prices only. No interpolation at 3%. Check baseline overlap with U16.
+U33,Surat,POA,Energy cost,USD/kWh,1,0.018,Sections 6.6 and 6.7,limit,Explicit prices only. No interpolation at 3%. Check baseline overlap with U16.
+U33,Surat,POA,Energy cost,USD/kWh,5,0.007,Sections 6.6 and 6.7,limit,Explicit prices only. No interpolation at 3%. Check baseline overlap with U16.
+U47,Run 30,NSGA-GWO,Reported system cost,USD,0,32797.48,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 2,NSGA-GWO,Reported system cost,USD,0,32820.37,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 1,NSGA-GWO,Reported system cost,USD,0,32820.37,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 7,NSGA-GWO,Reported system cost,USD,0,33003.05,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 27,NSGA-GWO,Reported system cost,USD,0,33205.67,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 30,NSGA-GWO,Reported system cost,USD,0.37,32384.54,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 2,NSGA-GWO,Reported system cost,USD,0.57,32857.76,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 1,NSGA-GWO,Reported system cost,USD,2.15,30815.01,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 7,NSGA-GWO,Reported system cost,USD,1.24,32225.76,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 27,NSGA-GWO,Reported system cost,USD,0.64,32271.9,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 30,NSGA-GWO,Reported system cost,USD,1.23,31675.48,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 2,NSGA-GWO,Reported system cost,USD,1.99,31205.84,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 1,NSGA-GWO,Reported system cost,USD,2.39,30561.09,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 7,NSGA-GWO,Reported system cost,USD,3.11,30591.4,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 27,NSGA-GWO,Reported system cost,USD,0.96,31959.67,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 30,NSGA-GWO,Reported system cost,USD,2.96,30164.28,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 2,NSGA-GWO,Reported system cost,USD,2.92,30181.42,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 1,NSGA-GWO,Reported system cost,USD,4.36,29155.23,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 7,NSGA-GWO,Reported system cost,USD,4.83,28820.55,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 27,NSGA-GWO,Reported system cost,USD,1.83,30986.01,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 30,NSGA-GWO,Reported system cost,USD,4.70,28847.06,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 2,NSGA-GWO,Reported system cost,USD,3.72,29559.88,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 1,NSGA-GWO,Reported system cost,USD,5.55,28531.56,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 7,NSGA-GWO,Reported system cost,USD,8.17,27165.87,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 27,NSGA-GWO,Reported system cost,USD,3.33,29806.89,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 30,NSGA-GWO,Reported system cost,USD,6.46,27773.53,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 2,NSGA-GWO,Reported system cost,USD,5.24,28735.21,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 1,NSGA-GWO,Reported system cost,USD,7.08,27367.04,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 7,NSGA-GWO,Reported system cost,USD,9.45,26335.23,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 27,NSGA-GWO,Reported system cost,USD,4.84,29196.38,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 30,NSGA-GWO,Reported system cost,USD,9.04,26015.12,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 2,NSGA-GWO,Reported system cost,USD,7.08,27667.34,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 1,NSGA-GWO,Reported system cost,USD,8.05,26713.54,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 7,NSGA-GWO,Reported system cost,USD,10.33,25466.8,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U47,Run 27,NSGA-GWO,Reported system cost,USD,6.69,27984.08,Table 6,outcome,"Selected runs, not experimentally assigned loss levels"
+U62,River hydro hybrid,MOPSO,System cost,USD,5.0693,867056.8,Table 8,outcome,Solution 1. Omit ideal reference.
+U62,River hydro hybrid,MOPSO,System cost,USD,1.5098,989136.4,Table 8,outcome,Solution 2. Omit ideal reference.
+U68,PV-wind-biomass,NSGA-II,Levelized cost,USD/kWh,6.1,0.149,Table 5,outcome,S1
+U68,PV-wind-biomass,NSGA-II,Levelized cost,USD/kWh,2.0,0.167,Table 5,outcome,S2
+U68,PV-wind-biomass,NSGA-II,Levelized cost,USD/kWh,0.47,0.184,Table 5,outcome,S3
+U68,PV-wind-biomass,NSGA-II,Levelized cost,USD/kWh,1.7,0.173,Table 5,outcome,S4
+U68,PV-wind-biomass,NSGA-II,Levelized cost,USD/kWh,0.18,0.196,Table 5,outcome,S5
+V36,Djelfa,MOSSA,COE,USD/kWh,27.079,0.255,Table 6 #1,achieved LPSP,RE = 90.46%
+V36,Djelfa,MOSSA,COE,USD/kWh,27.118,0.252,Table 6 #2,achieved LPSP,RE = 90.31%
+V36,Djelfa,MOSSA,COE,USD/kWh,27.153,0.251,Table 6 #3,achieved LPSP,RE = 90.27%
+V36,Djelfa,MOSSA,COE,USD/kWh,27.213,0.249,Table 6 #4,achieved LPSP,RE = 90.17%
+V36,Djelfa,MOSSA,COE,USD/kWh,27.215,0.249,Table 6 #5,achieved LPSP,RE = 90.17%
+V36,Djelfa,MOSSA,COE,USD/kWh,27.859,0.214,Table 6 #6,achieved LPSP,RE = 88.18%
+V36,Djelfa,MOSSA,COE,USD/kWh,28.105,0.201,Table 6 #7,achieved LPSP,RE = 87.2%
+V36,Djelfa,MOSSA,COE,USD/kWh,28.126,0.196,Table 6 #8,achieved LPSP,RE = 86.8%
+V36,Djelfa,MOSSA,COE,USD/kWh,28.252,0.191,Table 6 #9,achieved LPSP,RE = 86.36%
+V36,Djelfa,MOSSA,COE,USD/kWh,28.424,0.187,Table 6 #10,achieved LPSP,RE = 85.9%
+V36,Djelfa,MOSSA,COE,USD/kWh,29.353,0.161,Table 6 #11,achieved LPSP,RE = 82.49%
+V36,Djelfa,MOSSA,COE,USD/kWh,29.382,0.158,Table 6 #12,achieved LPSP,RE = 82.04%
+V36,Djelfa,MOSSA,COE,USD/kWh,29.57,0.152,Table 6 #13,achieved LPSP,RE = 81.12%
+V36,Djelfa,MOSSA,COE,USD/kWh,30.028,0.145,Table 6 #14,achieved LPSP,RE = 79.41%
+V36,Djelfa,MOSSA,COE,USD/kWh,30.294,0.141,Table 6 #15,achieved LPSP,RE = 78.46%
+V36,Djelfa,MOSSA,COE,USD/kWh,30.48,0.139,Table 6 #16,achieved LPSP,RE = 77.94%
+V36,Djelfa,MOSSA,COE,USD/kWh,30.715,0.136,Table 6 #17,achieved LPSP,RE = 77.17%
+V36,Djelfa,MOSSA,COE,USD/kWh,30.962,0.135,Table 6 #18,achieved LPSP,RE = 76.61%
+V36,Djelfa,MOSSA,COE,USD/kWh,31.026,0.134,Table 6 #19,achieved LPSP,RE = 75.63%
+V36,Djelfa,MOSSA,COE,USD/kWh,31.121,0.133,Table 6 #20,achieved LPSP,RE = 75.24%
+V36,Djelfa,MODA,COE,USD/kWh,27.149,0.286,Table 7 #1,achieved LPSP,RE = 90.99%
+V36,Djelfa,MODA,COE,USD/kWh,27.154,0.283,Table 7 #2,achieved LPSP,RE = 90.99%
+V36,Djelfa,MODA,COE,USD/kWh,27.155,0.282,Table 7 #3,achieved LPSP,RE = 90.96%
+V36,Djelfa,MODA,COE,USD/kWh,27.158,0.28,Table 7 #4,achieved LPSP,RE = 90.99%
+V36,Djelfa,MODA,COE,USD/kWh,27.177,0.278,Table 7 #5,achieved LPSP,RE = 90.91%
+V36,Djelfa,MODA,COE,USD/kWh,27.215,0.274,Table 7 #6,achieved LPSP,RE = 90.76%
+V36,Djelfa,MODA,COE,USD/kWh,27.223,0.274,Table 7 #7,achieved LPSP,RE = 90.77%
+V36,Djelfa,MODA,COE,USD/kWh,27.642,0.273,Table 7 #8,achieved LPSP,RE = 90.47%
+V36,Djelfa,MODA,COE,USD/kWh,28.132,0.221,Table 7 #9,achieved LPSP,RE = 88.41%
+V36,Djelfa,MODA,COE,USD/kWh,28.425,0.193,Table 7 #10,achieved LPSP,RE = 86.12%
+V36,Djelfa,MODA,COE,USD/kWh,28.495,0.192,Table 7 #11,achieved LPSP,RE = 86.01%
+V36,Djelfa,MODA,COE,USD/kWh,29.184,0.165,Table 7 #12,achieved LPSP,RE = 83.16%
+V36,Djelfa,MODA,COE,USD/kWh,29.523,0.16,Table 7 #13,achieved LPSP,RE = 81.51%
+V36,Djelfa,MODA,COE,USD/kWh,30.257,0.149,Table 7 #14,achieved LPSP,RE = 79.62%
+V36,Djelfa,MODA,COE,USD/kWh,30.482,0.146,Table 7 #15,achieved LPSP,RE = 78.93%
+V36,Djelfa,MODA,COE,USD/kWh,30.496,0.146,Table 7 #16,achieved LPSP,RE = 78.9%
+V36,Djelfa,MODA,COE,USD/kWh,30.502,0.146,Table 7 #17,achieved LPSP,RE = 78.88%
+V36,Djelfa,MODA,COE,USD/kWh,30.711,0.144,Table 7 #18,achieved LPSP,RE = 78.48%
+V36,Djelfa,MODA,COE,USD/kWh,31.347,0.134,Table 7 #19,achieved LPSP,RE = 75.4%
+V36,Djelfa,MODA,COE,USD/kWh,31.411,0.134,Table 7 #20,achieved LPSP,RE = 75.25%
+V36,Djelfa,MOGOA,COE,USD/kWh,27.021,0.307,Table 8 #1,achieved LPSP,RE = 91.74%
+V36,Djelfa,MOGOA,COE,USD/kWh,27.332,0.277,Table 8 #2,achieved LPSP,RE = 90.68%
+V36,Djelfa,MOGOA,COE,USD/kWh,27.442,0.254,Table 8 #3,achieved LPSP,RE = 90.32%
+V36,Djelfa,MOGOA,COE,USD/kWh,27.825,0.247,Table 8 #4,achieved LPSP,RE = 89.81%
+V36,Djelfa,MOGOA,COE,USD/kWh,27.831,0.247,Table 8 #5,achieved LPSP,RE = 89.80%
+V36,Djelfa,MOGOA,COE,USD/kWh,28.119,0.244,Table 8 #6,achieved LPSP,RE = 89.64%
+V36,Djelfa,MOGOA,COE,USD/kWh,28.356,0.241,Table 8 #7,achieved LPSP,RE = 89.43%
+V36,Djelfa,MOGOA,COE,USD/kWh,28.459,0.208,Table 8 #8,achieved LPSP,RE = 87.56%
+V36,Djelfa,MOGOA,COE,USD/kWh,29.275,0.198,Table 8 #9,achieved LPSP,RE = 86.14%
+V36,Djelfa,MOGOA,COE,USD/kWh,29.304,0.196,Table 8 #10,achieved LPSP,RE = 85.55%
+V36,Djelfa,MOGOA,COE,USD/kWh,29.350,0.184,Table 8 #11,achieved LPSP,RE = 84.57%
+V36,Djelfa,MOGOA,COE,USD/kWh,29.387,0.184,Table 8 #12,achieved LPSP,RE = 84.49%
+V36,Djelfa,MOGOA,COE,USD/kWh,29.811,0.167,Table 8 #13,achieved LPSP,RE = 82.92%
+V36,Djelfa,MOGOA,COE,USD/kWh,30.331,0.143,Table 8 #14,achieved LPSP,RE = 77.88%
+V36,Djelfa,MOGOA,COE,USD/kWh,31.378,0.134,Table 8 #15,achieved LPSP,RE = 75.53%
+V36,Djelfa,MOGOA,COE,USD/kWh,32.600,0.119,Table 8 #16,achieved LPSP,RE = 70.42%
+V36,Djelfa,MOGOA,COE,USD/kWh,34.570,0.105,Table 8 #17,achieved LPSP,RE = 63.46%
+V36,Djelfa,MOGOA,COE,USD/kWh,34.950,0.102,Table 8 #18,achieved LPSP,RE = 61.84%
+V36,Djelfa,MOGOA,COE,USD/kWh,35.199,0.101,Table 8 #19,achieved LPSP,RE = 58.41%
+V36,Djelfa,MOGOA,COE,USD/kWh,38.810,0.084,Table 8 #20,achieved LPSP,RE = 45.94%
+V36,Djelfa,MOALO,COE,USD/kWh,27.018,0.29,Table 9 #1,achieved LPSP,RE = 91.67%
+V36,Djelfa,MOALO,COE,USD/kWh,27.228,0.28,Table 9 #2,achieved LPSP,RE = 91.19%
+V36,Djelfa,MOALO,COE,USD/kWh,27.339,0.251,Table 9 #3,achieved LPSP,RE = 90.21%
+V36,Djelfa,MOALO,COE,USD/kWh,27.54,0.245,Table 9 #4,achieved LPSP,RE = 89.64%
+V36,Djelfa,MOALO,COE,USD/kWh,27.882,0.214,Table 9 #5,achieved LPSP,RE = 88.13%
+V36,Djelfa,MOALO,COE,USD/kWh,28.358,0.2,Table 9 #6,achieved LPSP,RE = 86.56%
+V36,Djelfa,MOALO,COE,USD/kWh,28.602,0.189,Table 9 #7,achieved LPSP,RE = 85.19%
+V36,Djelfa,MOALO,COE,USD/kWh,29.262,0.174,Table 9 #8,achieved LPSP,RE = 83.85%
+V36,Djelfa,MOALO,COE,USD/kWh,29.414,0.166,Table 9 #9,achieved LPSP,RE = 82.86%
+V36,Djelfa,MOALO,COE,USD/kWh,29.561,0.161,Table 9 #10,achieved LPSP,RE = 82.08%
+V36,Djelfa,MOALO,COE,USD/kWh,29.829,0.151,Table 9 #11,achieved LPSP,RE = 80.53%
+V36,Djelfa,MOALO,COE,USD/kWh,30.008,0.147,Table 9 #12,achieved LPSP,RE = 79.02%
+V36,Djelfa,MOALO,COE,USD/kWh,31.072,0.135,Table 9 #13,achieved LPSP,RE = 76.37%
+V36,Djelfa,MOALO,COE,USD/kWh,32.053,0.123,Table 9 #14,achieved LPSP,RE = 72.44%
+V36,Djelfa,MOALO,COE,USD/kWh,33.344,0.112,Table 9 #15,achieved LPSP,RE = 67.56%
+V36,Djelfa,MOALO,COE,USD/kWh,34.326,0.107,Table 9 #16,achieved LPSP,RE = 64.96%
+V36,Djelfa,MOALO,COE,USD/kWh,35.741,0.097,Table 9 #17,achieved LPSP,RE = 58.93%
+V36,Djelfa,MOALO,COE,USD/kWh,36.589,0.095,Table 9 #18,achieved LPSP,RE = 56.12%
+V36,Djelfa,MOALO,COE,USD/kWh,37.443,0.089,Table 9 #19,achieved LPSP,RE = 51.31%
+V36,Djelfa,MOALO,COE,USD/kWh,38.106,0.087,Table 9 #20,achieved LPSP,RE = 49.55%
+V40,Çanakkale Hydrogen,i-NSGA-II,Annual cost,USD/year,4.72,5129.25,Table 9 Cost,achieved LPSP,PEW_percent = 1.89
+V40,Çanakkale Hydrogen,i-NSGA-II,Annual cost,USD/year,0.55,11435.06,Table 9 Loss,achieved LPSP,PEW_percent = 4.47
+V40,Çanakkale Hydrogen,i-NSGA-II,Annual cost,USD/year,4.97,10586.14,Table 9 Waste,achieved LPSP,PEW_percent = 0.10
+V40,Çanakkale Hybrid,i-NSGA-II,Annual cost,USD/year,4.73,5031.17,Table 10 Cost,achieved LPSP,PEW_percent = 1.48
+V40,Çanakkale Hybrid,i-NSGA-II,Annual cost,USD/year,0.15,15417.91,Table 10 Loss,achieved LPSP,PEW_percent = 4.76
+V40,Çanakkale Hybrid,i-NSGA-II,Annual cost,USD/year,4.03,7945.56,Table 10 Waste,achieved LPSP,PEW_percent = 0.00
+V40,Çeşme Hydrogen,i-NSGA-II,Annual cost,USD/year,4.60,5128.30,Table 11 Cost,achieved LPSP,PEW_percent = 1.27
+V40,Çeşme Hydrogen,i-NSGA-II,Annual cost,USD/year,0.27,11533.57,Table 11 Loss,achieved LPSP,PEW_percent = 3.37
+V40,Çeşme Hydrogen,i-NSGA-II,Annual cost,USD/year,4.86,10696.06,Table 11 Waste,achieved LPSP,PEW_percent = 0.06
+V40,Çeşme Hybrid,i-NSGA-II,Annual cost,USD/year,4.99,5151.63,Table 12 Cost,achieved LPSP,PEW_percent = 0.29
+V40,Çeşme Hybrid,i-NSGA-II,Annual cost,USD/year,0.04,14346.29,Table 12 Loss,achieved LPSP,PEW_percent = 4.73
+V40,Çeşme Hybrid,i-NSGA-II,Annual cost,USD/year,3.86,8707.64,Table 12 Waste,achieved LPSP,PEW_percent = 0.00
+V40,Kahramanmaraş Hydrogen,i-NSGA-II,Annual cost,USD/year,4.51,5614.62,Table 13 Cost,achieved LPSP,PEW_percent = 3.46
+V40,Kahramanmaraş Hydrogen,i-NSGA-II,Annual cost,USD/year,1.82,13589.69,Table 13 Loss,achieved LPSP,PEW_percent = 3.64
+V40,Kahramanmaraş Hydrogen,i-NSGA-II,Annual cost,USD/year,4.57,11000.09,Table 13 Waste,achieved LPSP,PEW_percent = 0.50
+V40,Kahramanmaraş Hybrid,i-NSGA-II,Annual cost,USD/year,4.88,5821.96,Table 14 Cost,achieved LPSP,PEW_percent = 2.19
+V40,Kahramanmaraş Hybrid,i-NSGA-II,Annual cost,USD/year,0.30,16928.69,Table 14 Loss,achieved LPSP,PEW_percent = 3.43
+V40,Kahramanmaraş Hybrid,i-NSGA-II,Annual cost,USD/year,4.55,12789.41,Table 14 Waste,achieved LPSP,PEW_percent = 0.00
+V63,Isolated microgrid Hybrid,Base case,Annual cost,thousand_USD/year,0.020,328.5,Table 14 Cost-Optimal,achieved LOLP1,CO2_source_tons_year = 33.6
+V63,Isolated microgrid Hybrid,MOPSO,Annual cost,thousand_USD/year,0.005,412.8,Table 14 Reliability-Optimal,achieved LOLP1,CO2_source_tons_year = 28.4
+V63,Isolated microgrid Hybrid,MOPSO,Annual cost,thousand_USD/year,0.015,395.6,Table 14 Emissions-Optimal,achieved LOLP1,CO2_source_tons_year = 22.8
+V63,Isolated microgrid Hybrid,MOPSO,Annual cost,thousand_USD/year,0.012,345.2,Table 14 Balanced A,achieved LOLP1,CO2_source_tons_year = 29.5
+V63,Isolated microgrid Hybrid,MOPSO,Annual cost,thousand_USD/year,0.008,358.6,Table 14 Balanced B,achieved LOLP1,CO2_source_tons_year = 26.8
+V63,Isolated microgrid Hybrid,MOPSO,Annual cost,thousand_USD/year,0.016,342.8,Table 14 Balanced C,achieved LOLP1,CO2_source_tons_year = 26.2
+V106,Water tanks,Multi-objective genetic algorithm,COE,USD/kWh,0,0.06,"Section 4.3.2, scenario 1",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Water tanks,Multi-objective genetic algorithm,LCC,USD,0,114939,"Section 4.3.2, scenario 1",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Water tanks,Multi-objective genetic algorithm,COE,USD/kWh,1,0.05,"Section 4.3.2, scenario 1",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Water tanks,Multi-objective genetic algorithm,LCC,USD,1,97434,"Section 4.3.2, scenario 1",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Battery,Multi-objective genetic algorithm,COE,USD/kWh,0,0.148,"Section 4.3.2, scenario 2",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Battery,Multi-objective genetic algorithm,LCC,USD,0,287300,"Section 4.3.2, scenario 2",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Battery,Multi-objective genetic algorithm,COE,USD/kWh,1,0.077,"Section 4.3.2, scenario 2",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Battery,Multi-objective genetic algorithm,LCC,USD,1,147822,"Section 4.3.2, scenario 2",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Mixed,Multi-objective genetic algorithm,COE,USD/kWh,0,0.087,"Section 4.3.2, scenario 3",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Mixed,Multi-objective genetic algorithm,LCC,USD,0,168405,"Section 4.3.2, scenario 3",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Mixed,Multi-objective genetic algorithm,COE,USD/kWh,1,0.072,"Section 4.3.2, scenario 3",assigned LPSP limit,Baseline and stated first percentage-point increment
+V106,Mixed,Multi-objective genetic algorithm,LCC,USD,1,139630,"Section 4.3.2, scenario 3",assigned LPSP limit,Baseline and stated first percentage-point increment

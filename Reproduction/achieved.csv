@@ -1,0 +1,13 @@
+system,method,cap_percent,loss_percent,annual_USD,renewable_percent
+PV/wind/battery/diesel,Coati,0,0,24482,85
+PV/wind/battery/diesel,Coati,1,0.86,23464,85.5
+PV/wind/battery/diesel,Hippopotamus,0,0,24473,85
+PV/wind/battery/diesel,Hippopotamus,1,0.99,23333,87.5
+PV/battery/diesel,Coati,0,0,35848,77
+PV/battery/diesel,Coati,1,0.89,34714,76
+PV/battery/diesel,Hippopotamus,0,0,35848,77
+PV/battery/diesel,Hippopotamus,1,0.99,34650,76
+PV/wind/diesel,Coati,0,0,26271,79.6
+PV/wind/diesel,Coati,1,0.92,25045,80.6
+PV/wind/diesel,Hippopotamus,0,0,26270,79.6
+PV/wind/diesel,Hippopotamus,1,0.999,24956,80.6

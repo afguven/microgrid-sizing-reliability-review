@@ -1,0 +1,25 @@
+record,table,system,storage,candidate,cost,unit,loss_percent,loss_metric,third,third_metric,method
+V40,9,Çanakkale,Hydrogen,Cost,5129.25,USD/year,4.72,LPSP,1.89,PEW_percent,i-NSGA-II
+V40,9,Çanakkale,Hydrogen,Loss,11435.06,USD/year,0.55,LPSP,4.47,PEW_percent,i-NSGA-II
+V40,9,Çanakkale,Hydrogen,Waste,10586.14,USD/year,4.97,LPSP,0.10,PEW_percent,i-NSGA-II
+V40,10,Çanakkale,Hybrid,Cost,5031.17,USD/year,4.73,LPSP,1.48,PEW_percent,i-NSGA-II
+V40,10,Çanakkale,Hybrid,Loss,15417.91,USD/year,0.15,LPSP,4.76,PEW_percent,i-NSGA-II
+V40,10,Çanakkale,Hybrid,Waste,7945.56,USD/year,4.03,LPSP,0.00,PEW_percent,i-NSGA-II
+V40,11,Çeşme,Hydrogen,Cost,5128.30,USD/year,4.60,LPSP,1.27,PEW_percent,i-NSGA-II
+V40,11,Çeşme,Hydrogen,Loss,11533.57,USD/year,0.27,LPSP,3.37,PEW_percent,i-NSGA-II
+V40,11,Çeşme,Hydrogen,Waste,10696.06,USD/year,4.86,LPSP,0.06,PEW_percent,i-NSGA-II
+V40,12,Çeşme,Hybrid,Cost,5151.63,USD/year,4.99,LPSP,0.29,PEW_percent,i-NSGA-II
+V40,12,Çeşme,Hybrid,Loss,14346.29,USD/year,0.04,LPSP,4.73,PEW_percent,i-NSGA-II
+V40,12,Çeşme,Hybrid,Waste,8707.64,USD/year,3.86,LPSP,0.00,PEW_percent,i-NSGA-II
+V40,13,Kahramanmaraş,Hydrogen,Cost,5614.62,USD/year,4.51,LPSP,3.46,PEW_percent,i-NSGA-II
+V40,13,Kahramanmaraş,Hydrogen,Loss,13589.69,USD/year,1.82,LPSP,3.64,PEW_percent,i-NSGA-II
+V40,13,Kahramanmaraş,Hydrogen,Waste,11000.09,USD/year,4.57,LPSP,0.50,PEW_percent,i-NSGA-II
+V40,14,Kahramanmaraş,Hybrid,Cost,5821.96,USD/year,4.88,LPSP,2.19,PEW_percent,i-NSGA-II
+V40,14,Kahramanmaraş,Hybrid,Loss,16928.69,USD/year,0.30,LPSP,3.43,PEW_percent,i-NSGA-II
+V40,14,Kahramanmaraş,Hybrid,Waste,12789.41,USD/year,4.55,LPSP,0.00,PEW_percent,i-NSGA-II
+V63,14,Isolated microgrid,Hybrid,Cost-Optimal,328.5,thousand_USD/year,0.020,LOLP1,33.6,CO2_source_tons_year,Base case
+V63,14,Isolated microgrid,Hybrid,Reliability-Optimal,412.8,thousand_USD/year,0.005,LOLP1,28.4,CO2_source_tons_year,MOPSO
+V63,14,Isolated microgrid,Hybrid,Emissions-Optimal,395.6,thousand_USD/year,0.015,LOLP1,22.8,CO2_source_tons_year,MOPSO
+V63,14,Isolated microgrid,Hybrid,Balanced A,345.2,thousand_USD/year,0.012,LOLP1,29.5,CO2_source_tons_year,MOPSO
+V63,14,Isolated microgrid,Hybrid,Balanced B,358.6,thousand_USD/year,0.008,LOLP1,26.8,CO2_source_tons_year,MOPSO
+V63,14,Isolated microgrid,Hybrid,Balanced C,342.8,thousand_USD/year,0.016,LOLP1,26.2,CO2_source_tons_year,MOPSO

@@ -1,0 +1,4 @@
+system,n,coati_min,coati_mean,coati_sd,hippo_min,hippo_mean,hippo_sd
+PV/wind/battery/diesel,25,24482,25931,2035,24473,24968,664
+PV/battery/diesel,25,35848,36066,699,35848,35850,2
+PV/wind/diesel,25,26271,27706,4487,26270,26270,0.3

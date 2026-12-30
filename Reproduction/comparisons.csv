@@ -1,0 +1,6 @@
+id,metric,reference,compared,unit,before,after,source_location
+F100,Multi-objective mean LCOE,7% rate,15% rate,US cents/kWh,5.7,8.72,Sensitivity analysis following Table 10
+F100,Single-objective mean LCOE,7% rate,15% rate,US cents/kWh,7.07,10.89,Sensitivity analysis following Table 10
+F101,Case 1 emissions,NSGA-II,Proposed,t/h,0.238,0.115,"Modified IEEE 30-bus results, Case 1"
+F101,Case 1 generation cost,MOGOA,Proposed,USD/h,785.7,840.1,"Modified IEEE 30-bus results, Case 1"
+F101,Case 2 active power loss,NSGA-II,Proposed,MW,3.14,2.79,"Modified IEEE 30-bus results, Case 2. Printed narrative 11.5% reduction."

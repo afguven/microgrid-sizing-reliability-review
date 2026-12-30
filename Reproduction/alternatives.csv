@@ -1,0 +1,37 @@
+inputs,method,cap_percent,annual_USD,loss_percent,renewable_percent,emissions_kg_year,origin
+Actual,SA,2,59591,1.9652,93.33,1948,Table 3
+Actual,HS,2,68693,1.651,94.7,1769,Table 3
+Actual,PSO,2,58092,1.9989,91,2203,Table 3
+Actual,H-HS-SA,2,58092,1.9989,91,2203,Table 3
+Actual,H-HS-SA,1,62038,0.995,96.11,1686,Table 4
+Actual,H-HS-SA,0,65479,0,100,1419,Table 4
+Load,SA,2,53979,1.8252,89.99,2110,Table 3
+Load,HS,2,59776,1.8181,87.91,2281,Table 3
+Load,PSO,2,50304,1.9943,87.7,2384,Table 3
+Load,H-HS-SA,2,49762,1.9997,86.57,2483,Table 3
+Load,H-HS-SA,1,55252,0.9898,95.84,1604,Table 4
+Load,H-HS-SA,0,58580,0,100,1160,Table 4
+Load + solar,SA,2,46343,1.9351,76.4,3647,Table 3
+Load + solar,HS,2,63570,0.9987,96.09,1496,Table 3
+Load + solar,PSO,2,45539,1.9874,81.13,2898,Table 3
+Load + solar,H-HS-SA,2,45285,1.9862,73.25,3976,Table 3
+Load + solar,H-HS-SA,1,50991,0.9937,93.46,1768,Table 4
+Load + solar,H-HS-SA,0,55882,0,100,1111,Table 4
+Load + wind,SA,2,55248,1.9337,84.85,3347,Table 3
+Load + wind,HS,2,60306,1.9514,91.99,1848,Table 3
+Load + wind,PSO,2,49960,1.9902,87.07,2437,Table 3
+Load + wind,H-HS-SA,2,49656,1.9653,85.99,2526,Table 3
+Load + wind,H-HS-SA,1,54793,0.9727,95.84,1586,Table 4
+Load + wind,H-HS-SA,0,58410,0,100,1153,Table 4
+Load + temperature,SA,2,50757,1.7899,89.09,2241,Table 3
+Load + temperature,HS,2,59951,1.8376,87.18,2318,Table 3
+Load + temperature,PSO,2,50243,1.9862,87.58,2380,Table 3
+Load + temperature,H-HS-SA,2,49542,1.9853,86.02,2508,Table 3
+Load + temperature,H-HS-SA,1,54701,0.9808,95.65,1589,Table 4
+Load + temperature,H-HS-SA,0,58454,0,100,1150,Table 4
+Load + all,SA,2,58002,1.4225,95.19,1692,Table 3
+Load + all,HS,2,64446,0.6294,99.57,1212,Table 3
+Load + all,PSO,2,53558,1.9568,89.24,2322,Table 3
+Load + all,H-HS-SA,2,52881,1.9859,88.63,2384,Table 3
+Load + all,H-HS-SA,1,58035,0.9807,95.45,1688,Table 4
+Load + all,H-HS-SA,0,60888,0,100,1212,Table 4

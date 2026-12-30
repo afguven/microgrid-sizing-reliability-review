@@ -1,0 +1,9 @@
+id,date,query,requested_results,token_budget
+Q7,2026-12-12,"""LPSP"" ""0.5%"" ""1%"" ""annual cost"" hybrid renewable energy optimization algorithm photovoltaic wind battery sensitivity 2022..2026",10,7400
+Q8,2026-12-12,"""different values of LPSP"" ""annual cost"" hybrid renewable energy system sizing 2022..2026 -honey",10,7400
+Q9,2026-12-12,"""different LPSP"" ""total annual cost"" hybrid energy systems optimization metaheuristic battery 2022..2026",10,7400
+Q10,2026-12-12,"""LPSP"" ""from 0%"" ""to 5%"" cost hybrid renewable energy system metaheuristic sizing 2022..2026",10,7400
+Q11,2026-12-12,"""LPSP"" ""from 0"" ""COE"" increases reliability optimum hybrid stand-alone ""algorithm"" sensitivity 2022..2026",10,7400
+Q12,2026-12-12,"""reliability levels"" ""loss of load"" ""cost"" wind solar photovoltaic optimal sizing battery genetic algorithm off grid 2022..2026",10,7400
+Q13,2026-12-12,"""loss of power supply probability"" ""Pareto"" off grid NPC LCOE sizing ""solution"" NSGA-II microgrid table 2022..2026",10,7400
+Q14,2026-12-12,"""unmet load"" ""optimal sizing"" ""sensitivity"" renewable energy ""algorithm"" annualized cost hybrid standalone reliability 2022..2026",10,7400

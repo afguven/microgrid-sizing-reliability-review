@@ -1,0 +1,140 @@
+record,source,method,system,metric,unit,cap_percent,cost,locator
+R26,F097,Harris Hawks,Discrete hydrogen system,Annual cost,USD/year,0,9661,Table 22 and Section 5.6.2
+R26,F097,Harris Hawks,Discrete hydrogen system,Annual cost,USD/year,0.5,17952,Table 22 and Section 5.6.2
+R26,F097,Harris Hawks,Discrete hydrogen system,Annual cost,USD/year,1,17952,Table 22 and Section 5.6.2
+R26,F097,CDO,Discrete hydrogen system,Annual cost,USD/year,0,11691,Table 22 and Section 5.6.2
+R26,F097,CDO,Discrete hydrogen system,Annual cost,USD/year,0.5,11219,Table 22 and Section 5.6.2
+R26,F097,CDO,Discrete hydrogen system,Annual cost,USD/year,1,9190,Table 22 and Section 5.6.2
+R26,F097,INFO,Discrete hydrogen system,Annual cost,USD/year,0,13444,Table 22 and Section 5.6.2
+R26,F097,INFO,Discrete hydrogen system,Annual cost,USD/year,0.5,13204,Table 22 and Section 5.6.2
+R26,F097,INFO,Discrete hydrogen system,Annual cost,USD/year,1,10202,Table 22 and Section 5.6.2
+R18,F041,MFOA,Grid-connected campus,Levelized cost,USD/kWh,0.5,0.1443,Table 3
+R18,F041,MFOA,Grid-connected campus,Levelized cost,USD/kWh,2,0.1427,Table 4
+R18,F041,MFOA,Grid-connected campus,Levelized cost,USD/kWh,5,0.1395,Table 5
+R18,F041,MFOA,Grid-connected campus,Levelized cost,USD/kWh,10,0.1342,Table 6
+R18,F041,MFOA,Grid-connected campus,Net present cost,USD,0.5,3508500,Table 3
+R18,F041,MFOA,Grid-connected campus,Net present cost,USD,2,3472100,Table 4
+R18,F041,MFOA,Grid-connected campus,Net present cost,USD,5,3392000,Table 5
+R18,F041,MFOA,Grid-connected campus,Net present cost,USD,10,3254200,Table 6
+R18,F041,MFOA,Grid-connected campus,Annual cost,USD/year,0.5,314260,Table 3
+R18,F041,MFOA,Grid-connected campus,Annual cost,USD/year,2,310780,Table 4
+R18,F041,MFOA,Grid-connected campus,Annual cost,USD/year,5,303820,Table 5
+R18,F041,MFOA,Grid-connected campus,Annual cost,USD/year,10,292140,Table 6
+R18,F041,WOA,Grid-connected campus,Levelized cost,USD/kWh,0.5,0.1443,Table 3
+R18,F041,WOA,Grid-connected campus,Levelized cost,USD/kWh,2,0.1427,Table 4
+R18,F041,WOA,Grid-connected campus,Levelized cost,USD/kWh,5,0.1395,Table 5
+R18,F041,WOA,Grid-connected campus,Levelized cost,USD/kWh,10,0.1342,Table 6
+R18,F041,WOA,Grid-connected campus,Net present cost,USD,0.5,3505400,Table 3
+R18,F041,WOA,Grid-connected campus,Net present cost,USD,2,3470000,Table 4
+R18,F041,WOA,Grid-connected campus,Net present cost,USD,5,3390300,Table 5
+R18,F041,WOA,Grid-connected campus,Net present cost,USD,10,3287600,Table 6
+R18,F041,WOA,Grid-connected campus,Annual cost,USD/year,0.5,314270,Table 3
+R18,F041,WOA,Grid-connected campus,Annual cost,USD/year,2,310790,Table 4
+R18,F041,WOA,Grid-connected campus,Annual cost,USD/year,5,303830,Table 5
+R18,F041,WOA,Grid-connected campus,Annual cost,USD/year,10,292220,Table 6
+R18,F041,FPA,Grid-connected campus,Levelized cost,USD/kWh,0.5,0.1444,Table 3
+R18,F041,FPA,Grid-connected campus,Levelized cost,USD/kWh,2,0.1428,Table 4
+R18,F041,FPA,Grid-connected campus,Levelized cost,USD/kWh,5,0.1396,Table 5
+R18,F041,FPA,Grid-connected campus,Levelized cost,USD/kWh,10,0.1342,Table 6
+R18,F041,FPA,Grid-connected campus,Net present cost,USD,0.5,3525600,Table 3
+R18,F041,FPA,Grid-connected campus,Net present cost,USD,2,3415500,Table 4
+R18,F041,FPA,Grid-connected campus,Net present cost,USD,5,3434400,Table 5
+R18,F041,FPA,Grid-connected campus,Net present cost,USD,10,3267000,Table 6
+R18,F041,FPA,Grid-connected campus,Annual cost,USD/year,0.5,314430,Table 3
+R18,F041,FPA,Grid-connected campus,Annual cost,USD/year,2,310920,Table 4
+R18,F041,FPA,Grid-connected campus,Annual cost,USD/year,5,303980,Table 5
+R18,F041,FPA,Grid-connected campus,Annual cost,USD/year,10,292260,Table 6
+R18,F041,GA,Grid-connected campus,Levelized cost,USD/kWh,0.5,0.1443,Table 3
+R18,F041,GA,Grid-connected campus,Levelized cost,USD/kWh,2,0.1427,Table 4
+R18,F041,GA,Grid-connected campus,Levelized cost,USD/kWh,5,0.1395,Table 5
+R18,F041,GA,Grid-connected campus,Levelized cost,USD/kWh,10,0.1342,Table 6
+R18,F041,GA,Grid-connected campus,Net present cost,USD,0.5,3525500,Table 3
+R18,F041,GA,Grid-connected campus,Net present cost,USD,2,3483900,Table 4
+R18,F041,GA,Grid-connected campus,Net present cost,USD,5,3415800,Table 5
+R18,F041,GA,Grid-connected campus,Net present cost,USD,10,3281300,Table 6
+R18,F041,GA,Grid-connected campus,Annual cost,USD/year,0.5,314330,Table 3
+R18,F041,GA,Grid-connected campus,Annual cost,USD/year,2,310850,Table 4
+R18,F041,GA,Grid-connected campus,Annual cost,USD/year,5,303860,Table 5
+R18,F041,GA,Grid-connected campus,Annual cost,USD/year,10,292160,Table 6
+R09,Gupta et al.,Coati,PV/wind/battery/diesel,Annual cost,USD/year,0,24482,Table 3
+R09,Gupta et al.,Coati,PV/wind/battery/diesel,Annual cost,USD/year,1,23464,Table 3
+R09,Gupta et al.,Hippopotamus,PV/wind/battery/diesel,Annual cost,USD/year,0,24473,Table 3
+R09,Gupta et al.,Hippopotamus,PV/wind/battery/diesel,Annual cost,USD/year,1,23333,Table 3
+R09,Gupta et al.,Coati,PV/battery/diesel,Annual cost,USD/year,0,35848,Table 4
+R09,Gupta et al.,Coati,PV/battery/diesel,Annual cost,USD/year,1,34714,Table 4
+R09,Gupta et al.,Hippopotamus,PV/battery/diesel,Annual cost,USD/year,0,35848,Table 4
+R09,Gupta et al.,Hippopotamus,PV/battery/diesel,Annual cost,USD/year,1,34650,Table 4
+R09,Gupta et al.,Coati,PV/wind/diesel,Annual cost,USD/year,0,26271,Table 5
+R09,Gupta et al.,Coati,PV/wind/diesel,Annual cost,USD/year,1,25045,Table 5
+R09,Gupta et al.,Hippopotamus,PV/wind/diesel,Annual cost,USD/year,0,26270,Table 5
+R09,Gupta et al.,Hippopotamus,PV/wind/diesel,Annual cost,USD/year,1,24956,Table 5
+R32,F056,H-HS-SA,Actual,Annual cost,USD/year,0,65479,Table 4
+R32,F056,H-HS-SA,Actual,Annual cost,USD/year,1,62038,Table 4
+R32,F056,H-HS-SA,Actual,Annual cost,USD/year,2,58092,Table 4
+R32,F056,H-HS-SA,Actual,Annual cost,USD/year,3,53851,Table 4
+R32,F056,H-HS-SA,Actual,Annual cost,USD/year,4,49694,Table 4
+R32,F056,H-HS-SA,Load,Annual cost,USD/year,0,58580,Table 4
+R32,F056,H-HS-SA,Load,Annual cost,USD/year,1,55252,Table 4
+R32,F056,H-HS-SA,Load,Annual cost,USD/year,2,49762,Table 4
+R32,F056,H-HS-SA,Load,Annual cost,USD/year,3,45196,Table 4
+R32,F056,H-HS-SA,Load,Annual cost,USD/year,4,42696,Table 4
+R32,F056,H-HS-SA,Load + solar,Annual cost,USD/year,0,55882,Table 4
+R32,F056,H-HS-SA,Load + solar,Annual cost,USD/year,1,50991,Table 4
+R32,F056,H-HS-SA,Load + solar,Annual cost,USD/year,2,45285,Table 4
+R32,F056,H-HS-SA,Load + solar,Annual cost,USD/year,3,40798,Table 4
+R32,F056,H-HS-SA,Load + solar,Annual cost,USD/year,4,39384,Table 4
+R32,F056,H-HS-SA,Load + wind,Annual cost,USD/year,0,58410,Table 4
+R32,F056,H-HS-SA,Load + wind,Annual cost,USD/year,1,54793,Table 4
+R32,F056,H-HS-SA,Load + wind,Annual cost,USD/year,2,49656,Table 4
+R32,F056,H-HS-SA,Load + wind,Annual cost,USD/year,3,44421,Table 4
+R32,F056,H-HS-SA,Load + wind,Annual cost,USD/year,4,42658,Table 4
+R32,F056,H-HS-SA,Load + temperature,Annual cost,USD/year,0,58454,Table 4
+R32,F056,H-HS-SA,Load + temperature,Annual cost,USD/year,1,54701,Table 4
+R32,F056,H-HS-SA,Load + temperature,Annual cost,USD/year,2,49542,Table 4
+R32,F056,H-HS-SA,Load + temperature,Annual cost,USD/year,3,44448,Table 4
+R32,F056,H-HS-SA,Load + temperature,Annual cost,USD/year,4,42637,Table 4
+R32,F056,H-HS-SA,Load + all,Annual cost,USD/year,0,60888,Table 4
+R32,F056,H-HS-SA,Load + all,Annual cost,USD/year,1,58035,Table 4
+R32,F056,H-HS-SA,Load + all,Annual cost,USD/year,2,52881,Table 4
+R32,F056,H-HS-SA,Load + all,Annual cost,USD/year,3,48314,Table 4
+R32,F056,H-HS-SA,Load + all,Annual cost,USD/year,4,44791,Table 4
+R03,Das et al.,Salp swarm,Desalination,Levelized cost,USD/kWh,5,0.173,"Section 4.6, discussion of Fig. 22"
+R03,Das et al.,Salp swarm,Desalination,Levelized cost,USD/kWh,10,0.17,"Section 4.6, discussion of Fig. 22"
+R03,Das et al.,Salp swarm,Desalination,Levelized cost,USD/kWh,12,0.169,"Section 4.6, discussion of Fig. 22"
+R19,Tsai,PSO-GWO,Microgrid,Life-cycle cost,million USD,0,2.146,Table 6
+R19,Tsai,PSO-GWO,Microgrid,Life-cycle cost,million USD,1,2.024,Table 6
+R19,Tsai,PSO-GWO,Microgrid,Life-cycle cost,million USD,3,1.905,Table 6
+R19,Tsai,PSO-GWO,Microgrid,Life-cycle cost,million USD,5,1.818,Table 6
+R19,Tsai,PSO-GWO,Microgrid,Unit cost,USD/kWh,0,0.1125,Table 6
+R19,Tsai,PSO-GWO,Microgrid,Unit cost,USD/kWh,1,0.1058,Table 6
+R19,Tsai,PSO-GWO,Microgrid,Unit cost,USD/kWh,3,0.1142,Table 6
+R19,Tsai,PSO-GWO,Microgrid,Unit cost,USD/kWh,5,0.1111,Table 6
+R15,Yadav et al.,PSO,Pumped hydro,Life-cycle cost,USD,0,5691231.74,Table 3
+R15,Yadav et al.,PSO,Pumped hydro,Life-cycle cost,USD,5,5458271.65,Table 3
+R15,Yadav et al.,PSO,Pumped hydro,Unit cost,USD/kWh,0,0.2128,Table 3
+R15,Yadav et al.,PSO,Pumped hydro,Unit cost,USD/kWh,5,0.2041,Table 3
+R15,Yadav et al.,DE,Pumped hydro,Life-cycle cost,USD,0,5691231.74,Table 3
+R15,Yadav et al.,DE,Pumped hydro,Life-cycle cost,USD,5,5458271.65,Table 3
+R15,Yadav et al.,DE,Pumped hydro,Unit cost,USD/kWh,0,0.2128,Table 3
+R15,Yadav et al.,DE,Pumped hydro,Unit cost,USD/kWh,5,0.2041,Table 3
+R15,Yadav et al.,GWO,Pumped hydro,Life-cycle cost,USD,0,5691231.74,Table 3
+R15,Yadav et al.,GWO,Pumped hydro,Life-cycle cost,USD,5,5458271.65,Table 3
+R15,Yadav et al.,GWO,Pumped hydro,Unit cost,USD/kWh,0,0.2128,Table 3
+R15,Yadav et al.,GWO,Pumped hydro,Unit cost,USD/kWh,5,0.2042,Table 3
+R15,Yadav et al.,SCA,Pumped hydro,Life-cycle cost,USD,0,5758999.72,Table 3
+R15,Yadav et al.,SCA,Pumped hydro,Life-cycle cost,USD,5,5503857.19,Table 3
+R15,Yadav et al.,SCA,Pumped hydro,Unit cost,USD/kWh,0,0.2153,Table 3
+R15,Yadav et al.,SCA,Pumped hydro,Unit cost,USD/kWh,5,0.2058,Table 3
+R15,Yadav et al.,WOA,Pumped hydro,Life-cycle cost,USD,0,5831160.15,Table 3
+R15,Yadav et al.,WOA,Pumped hydro,Life-cycle cost,USD,5,5495008,Table 3
+R15,Yadav et al.,WOA,Pumped hydro,Unit cost,USD/kWh,0,0.218,Table 3
+R15,Yadav et al.,WOA,Pumped hydro,Unit cost,USD/kWh,5,0.2055,Table 3
+R15,Yadav et al.,MFO,Pumped hydro,Life-cycle cost,USD,0,5691231.74,Table 3
+R15,Yadav et al.,MFO,Pumped hydro,Life-cycle cost,USD,5,5458271.65,Table 3
+R15,Yadav et al.,MFO,Pumped hydro,Unit cost,USD/kWh,0,0.2128,Table 3
+R15,Yadav et al.,MFO,Pumped hydro,Unit cost,USD/kWh,5,0.2041,Table 3
+R49,Gharib et al.,MOGWO,PV/diesel,Net present cost,USD,0,525981.862,"Table 4, first scenario"
+R49,Gharib et al.,MOGWO,PV/diesel,Net present cost,USD,1,500477.596,"Table 4, first scenario"
+R49,Gharib et al.,MOGWO,PV/diesel,Net present cost,USD,2,463241.4896,"Table 4, first scenario"
+R49,Gharib et al.,MOGWO,PV/diesel,Net present cost,USD,5,411875.7123,"Table 4, first scenario"
+R49,Gharib et al.,MOGWO,PV/diesel,Net present cost,USD,10,364299.0561,"Table 4, first scenario"

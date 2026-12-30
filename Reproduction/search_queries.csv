@@ -1,0 +1,7 @@
+id,date,query,requested_results,token_budget
+Q1,2026-12-12,"""hybrid"" ""LPSP"" ""different"" ""values of LPSP"" optimal sizing metaheuristic cost reliability off grid 2022 2023 2024 2025 2026",10,7200
+Q2,2026-12-12,"""different LPSP"" optimization algorithm ""LCOE"" optimal sizing renewable microgrid 2022..2026",10,7200
+Q3,2026-12-12,"""LPSP"" ""0.01"" ""0.05"" ""optimal sizing"" ""LCOE"" algorithm stand-alone microgrid PV wind reliability sensitivity 2022..2026",10,7200
+Q4,2026-12-12,"""LPSP"" ""different reliability"" ""sizing"" algorithm photovoltaic ""cost"" hybrid energy 2022..2026",10,7200
+Q5,2026-12-12,"""LPSP"" ""effect of LPSP"" cost of energy ""optimization"" hybrid systems renewable energy metaheuristic 2022..2026",10,7200
+Q6,2026-12-12,"""allowable"" ""LPSP"" ""cost"" off-grid ""reliability"" optimization ""sizing"" sensitivity allowable loss 2022..2026",10,7200

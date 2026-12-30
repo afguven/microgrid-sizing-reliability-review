@@ -1,0 +1,85 @@
+inputs,floor_percent,methods,n_local,local_cost,expanded_cost,winners
+Actual,89,all,4,58092.0,58092.0,PSO@2 | H-HS-SA@2
+Actual,89,exclude PSO,3,58092.0,58092.0,H-HS-SA@2
+Actual,89.9,all,4,58092.0,58092.0,PSO@2 | H-HS-SA@2
+Actual,89.9,exclude PSO,3,58092.0,58092.0,H-HS-SA@2
+Actual,89.99,all,4,58092.0,58092.0,PSO@2 | H-HS-SA@2
+Actual,89.99,exclude PSO,3,58092.0,58092.0,H-HS-SA@2
+Actual,90,all,4,58092.0,58092.0,PSO@2 | H-HS-SA@2
+Actual,90,exclude PSO,3,58092.0,58092.0,H-HS-SA@2
+Actual,90.01,all,4,58092.0,58092.0,PSO@2 | H-HS-SA@2
+Actual,90.01,exclude PSO,3,58092.0,58092.0,H-HS-SA@2
+Actual,90.1,all,4,58092.0,58092.0,PSO@2 | H-HS-SA@2
+Actual,90.1,exclude PSO,3,58092.0,58092.0,H-HS-SA@2
+Actual,91,all,4,58092.0,58092.0,PSO@2 | H-HS-SA@2
+Actual,91,exclude PSO,3,58092.0,58092.0,H-HS-SA@2
+Load,89,all,1,53979.0,53979.0,SA@2
+Load,89,exclude PSO,1,53979.0,53979.0,SA@2
+Load,89.9,all,1,53979.0,53979.0,SA@2
+Load,89.9,exclude PSO,1,53979.0,53979.0,SA@2
+Load,89.99,all,1,53979.0,53979.0,SA@2
+Load,89.99,exclude PSO,1,53979.0,53979.0,SA@2
+Load,90,all,0,,55252.0,H-HS-SA@1
+Load,90,exclude PSO,0,,55252.0,H-HS-SA@1
+Load,90.01,all,0,,55252.0,H-HS-SA@1
+Load,90.01,exclude PSO,0,,55252.0,H-HS-SA@1
+Load,90.1,all,0,,55252.0,H-HS-SA@1
+Load,90.1,exclude PSO,0,,55252.0,H-HS-SA@1
+Load,91,all,0,,55252.0,H-HS-SA@1
+Load,91,exclude PSO,0,,55252.0,H-HS-SA@1
+Load + solar,89,all,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,89,exclude PSO,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,89.9,all,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,89.9,exclude PSO,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,89.99,all,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,89.99,exclude PSO,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,90,all,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,90,exclude PSO,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,90.01,all,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,90.01,exclude PSO,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,90.1,all,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,90.1,exclude PSO,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,91,all,1,63570.0,50991.0,H-HS-SA@1
+Load + solar,91,exclude PSO,1,63570.0,50991.0,H-HS-SA@1
+Load + wind,89,all,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,89,exclude PSO,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,89.9,all,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,89.9,exclude PSO,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,89.99,all,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,89.99,exclude PSO,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,90,all,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,90,exclude PSO,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,90.01,all,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,90.01,exclude PSO,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,90.1,all,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,90.1,exclude PSO,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,91,all,1,60306.0,54793.0,H-HS-SA@1
+Load + wind,91,exclude PSO,1,60306.0,54793.0,H-HS-SA@1
+Load + temperature,89,all,1,50757.0,50757.0,SA@2
+Load + temperature,89,exclude PSO,1,50757.0,50757.0,SA@2
+Load + temperature,89.9,all,0,,54701.0,H-HS-SA@1
+Load + temperature,89.9,exclude PSO,0,,54701.0,H-HS-SA@1
+Load + temperature,89.99,all,0,,54701.0,H-HS-SA@1
+Load + temperature,89.99,exclude PSO,0,,54701.0,H-HS-SA@1
+Load + temperature,90,all,0,,54701.0,H-HS-SA@1
+Load + temperature,90,exclude PSO,0,,54701.0,H-HS-SA@1
+Load + temperature,90.01,all,0,,54701.0,H-HS-SA@1
+Load + temperature,90.01,exclude PSO,0,,54701.0,H-HS-SA@1
+Load + temperature,90.1,all,0,,54701.0,H-HS-SA@1
+Load + temperature,90.1,exclude PSO,0,,54701.0,H-HS-SA@1
+Load + temperature,91,all,0,,54701.0,H-HS-SA@1
+Load + temperature,91,exclude PSO,0,,54701.0,H-HS-SA@1
+Load + all,89,all,3,53558.0,53558.0,PSO@2
+Load + all,89,exclude PSO,2,58002.0,58002.0,SA@2
+Load + all,89.9,all,2,58002.0,58002.0,SA@2
+Load + all,89.9,exclude PSO,2,58002.0,58002.0,SA@2
+Load + all,89.99,all,2,58002.0,58002.0,SA@2
+Load + all,89.99,exclude PSO,2,58002.0,58002.0,SA@2
+Load + all,90,all,2,58002.0,58002.0,SA@2
+Load + all,90,exclude PSO,2,58002.0,58002.0,SA@2
+Load + all,90.01,all,2,58002.0,58002.0,SA@2
+Load + all,90.01,exclude PSO,2,58002.0,58002.0,SA@2
+Load + all,90.1,all,2,58002.0,58002.0,SA@2
+Load + all,90.1,exclude PSO,2,58002.0,58002.0,SA@2
+Load + all,91,all,2,58002.0,58002.0,SA@2
+Load + all,91,exclude PSO,2,58002.0,58002.0,SA@2

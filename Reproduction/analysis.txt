@@ -1,0 +1,141 @@
+165 [65, 46, 22, 19, 13] Counter({'2026': 52, '2024': 40, '2025': 37, '2023': 24, '2022': 12}) Counter({'Elsevier': 139, 'Springer': 14, 'IEEE': 8, 'Wiley': 4})
+[[11 12  5  0  2]
+ [22 17  7  0  0]
+ [ 9  4  0  7  0]
+ [11  4 11 11  1]
+ [19  7  4  1  0]] [30 46 20 38 31] Counter({1: 73, 0: 50, 2: 34, 3: 8})
+167 [65, 48, 22, 19, 13] Counter({'2026': 52, '2024': 41, '2025': 38, '2023': 24, '2022': 12}) Counter({'Elsevier': 139, 'Springer': 14, 'IEEE': 10, 'Wiley': 4})
+[[11 14  5  0  2]
+ [22 17  7  0  0]
+ [ 9  4  0  7  0]
+ [11  4 11 11  1]
+ [19  8  4  1  0]] [32 46 20 38 32] Counter({1: 74, 0: 50, 2: 35, 3: 8})
+150 [58, 43, 20, 16, 13] Counter({'2026': 46, '2024': 38, '2025': 34, '2023': 22, '2022': 10}) Counter({'Elsevier': 125, 'Springer': 13, 'IEEE': 8, 'Wiley': 4})
+[[10 11  5  0  2]
+ [20 17  6  0  0]
+ [ 9  4  0  7  0]
+ [ 9  4 10  8  1]
+ [18  7  4  1  0]] [28 43 20 32 30] Counter({1: 65, 0: 45, 2: 32, 3: 8})
+26 [8, 9, 3, 0, 6] Counter({'2026': 9, '2024': 6, '2023': 4, '2025': 4, '2022': 3}) Counter({'Springer': 14, 'IEEE': 8, 'Wiley': 4})
+[[0 4 0 0 1]
+ [2 1 2 0 0]
+ [1 0 0 0 0]
+ [3 0 1 0 1]
+ [2 0 0 0 0]] [5 5 1 5 2] Counter({0: 13, 1: 8, 2: 5})
+11 [8, 0, 2, 1, 0] Counter({'2026': 4, '2024': 3, '2022': 2, '2023': 2}) Counter({'Springer': 4, 'Elsevier': 4, 'Wiley': 2, 'IEEE': 1})
+[[0 0 1 0 0]
+ [2 0 0 0 0]
+ [1 0 0 0 0]
+ [3 0 1 1 0]
+ [2 0 0 0 0]] [1 2 1 5 2] Counter({1: 5, 0: 3, 2: 3})
+Year × decision [[8, 4, 0, 0, 0], [8, 7, 2, 3, 4], [15, 9, 6, 8, 2], [19, 7, 4, 2, 5], [15, 19, 10, 6, 2]]
+Mobility [('F005', 'Operation'), ('F020', 'Design'), ('F034', 'Design'), ('F039', 'Design'), ('F042', 'Design'), ('F044', 'Design'), ('F050', 'Power flow'), ('F051', 'Power flow'), ('F052', 'Control'), ('F057', 'Design'), ('F058', 'Operation'), ('F059', 'Operation'), ('F060', 'Operation'), ('F061', 'Design'), ('F062', 'Design'), ('F063', 'Operation'), ('F082', 'Operation'), ('F083', 'Operation'), ('F084', 'Operation'), ('F089', 'Design'), ('F107', 'Operation'), ('F108', 'Operation'), ('F130', 'Operation'), ('F133', 'Operation'), ('F135', 'Design'), ('F149', 'Control'), ('F152', 'Design'), ('F154', 'Control'), ('F160', 'Control'), ('F163', 'Control')]
+Hydrogen or fuel cell [('F006', 'Design'), ('F016', 'Design'), ('F026', 'Design'), ('F031', 'Design'), ('F054', 'Operation'), ('F055', 'Design'), ('F056', 'Design'), ('F073', 'Estimation'), ('F075', 'Estimation'), ('F076', 'Estimation'), ('F077', 'Estimation'), ('F078', 'Estimation'), ('F079', 'Estimation'), ('F081', 'Estimation'), ('F091', 'Operation'), ('F097', 'Design'), ('F116', 'Operation'), ('F128', 'Operation'), ('F135', 'Design'), ('F164', 'Design')]
+Photovoltaics [('F002', 'Control'), ('F003', 'Control'), ('F004', 'Control'), ('F009', 'Operation'), ('F013', 'Control'), ('F014', 'Design'), ('F015', 'Design'), ('F022', 'Design'), ('F026', 'Design'), ('F031', 'Design'), ('F032', 'Control'), ('F038', 'Design'), ('F039', 'Design'), ('F040', 'Control'), ('F046', 'Control'), ('F050', 'Power flow'), ('F055', 'Design'), ('F069', 'Design'), ('F078', 'Estimation'), ('F092', 'Design'), ('F096', 'Control'), ('F100', 'Design'), ('F109', 'Control'), ('F112', 'Operation'), ('F116', 'Operation'), ('F134', 'Control'), ('F138', 'Operation'), ('F139', 'Estimation'), ('F148', 'Estimation'), ('F151', 'Control'), ('F153', 'Estimation'), ('F155', 'Estimation'), ('F157', 'Estimation'), ('F158', 'Estimation'), ('F159', 'Estimation'), ('F162', 'Estimation'), ('F166', 'Estimation'), ('F167', 'Estimation')]
+All mixed in operation [48, 63, 22, 19, 13]
+First 11 plus four extensions [8, 2, 2, 2, 1]
+Without secondary matches [63, 45, 22, 19, 12]
+Alternative Mobility [ 6 17  5  0  2]
+Alternative Hydrogen or fuel cell [6 7 0 7 0]
+Alternative Photovoltaics [ 9  6 11 11  1]
+CDO minus Harris Hawks, USD/year [ 2030. -6733. -8762.] Percent [ 21.01231757 -37.50557041 -48.80793226]
+Third method INFO (USD/year) [13444. 13204. 10202.]
+Cheapest in row, gap to second, running minimum, excess, change vs strictest [ 9661. 11219.  9190.] [2030. 1985. 1012.] [9661. 9661. 9190.] [   0. 1558.    0.] [   0. 1558. -471.]
+First reassignment with operation larger 10
+Design or operation 111 0.6727272727272727
+Relative excess vs. strict design, % [ 0.         16.12669496 -4.87527171]
+Active cases by evidence source Counter({'Article text': 8, 'Publisher summary': 7})
+F100 Multi-objective mean LCOE compared minus reference 3.02 US cents/kWh 52.9825 %
+F100 Single-objective mean LCOE compared minus reference 3.82 US cents/kWh 54.0311 %
+F101 Case 1 emissions compared minus reference -0.123 t/h -51.6807 %
+F101 Case 1 generation cost compared minus reference 54.4 USD/h 6.9238 %
+F101 Case 2 active power loss compared minus reference -0.35 MW -11.1465 %
+Targeted search Counter({'Signal': 27, 'Duplicate': 18, 'Include': 8, 'Outside': 4, 'Unresolved': 2, 'Relative only': 1})
+Annual cost series, rows, steps, fall/tie/rise 19 67 48 [46, 1, 1]
+Without R09 [40, 1, 1]
+Without R18 [34, 1, 1]
+Without R26 [42, 0, 0]
+Without R32 [22, 1, 1]
+Setting rows, first settings, subsequent settings, positive excess 43 11 32 1
+Change in endpoint unit costs, R03 [['R03', 'Salp swarm', 'Levelized cost', 5.0, 10.0, 0.173, 0.17, -0.002999999999999975, -1.734104046242757], ['R03', 'Salp swarm', 'Levelized cost', 10.0, 12.0, 0.17, 0.169, -0.0010000000000000009, -0.588235294117645]]
+F041 net present cost exception [['R18', 'FPA', 'Grid-connected campus', 2.0, 5.0, 3415500.0, 3434400.0, 18900.0, 0.5533596837944632]]
+R19 changes [['R19', 'PSO-GWO', 'Life-cycle cost', 0.0, 1.0, 2.146, 2.024, -0.12199999999999989, -5.684995340167753], ['R19', 'PSO-GWO', 'Life-cycle cost', 1.0, 3.0, 2.024, 1.905, -0.119, -5.8794466403162104], ['R19', 'PSO-GWO', 'Life-cycle cost', 3.0, 5.0, 1.905, 1.818, -0.08699999999999997, -4.566929133858267], ['R19', 'PSO-GWO', 'Unit cost', 0.0, 1.0, 0.1125, 0.1058, -0.006699999999999998, -5.955555555555558], ['R19', 'PSO-GWO', 'Unit cost', 1.0, 3.0, 0.1058, 0.1142, 0.00839999999999999, 7.939508506616244], ['R19', 'PSO-GWO', 'Unit cost', 3.0, 5.0, 0.1142, 0.1111, -0.0030999999999999917, -2.7145359019264403]]
+F056 annual_USD [24, 0, 0]
+F056 emissions_kg_year [0, 0, 24]
+F056 renewable_percent [24, 0, 0]
+R32 observed annual saving, increase in reported emissions, decline in renewable percentage points
+Actual 24.107 230.937 32.1
+Load 27.115 307.586 36.72
+Load + solar 29.523 351.665 42.35
+Load + wind 26.968 307.719 36.62
+Load + temperature 27.059 311.391 37.01
+Load + all 26.437 286.139 34.24
+R09 minimum and mean gaps and possible standard errors for correlations 1, 0, -1 [['PV/wind/battery/diesel', 9.0, 963.0, 274.2, 428.11778753048793, 539.8], ['PV/battery/diesel', 0.0, 216.0, 139.4, 139.80057224489462, 140.2], ['PV/wind/diesel', 1.0, 1436.0, 897.3399999999999, 897.4000020057945, 897.46]]
+Renewable floor, empty sets at 2%, extra costs incl. stricter alternatives 0 0 [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Renewable floor, empty sets at 2%, extra costs incl. stricter alternatives 80 0 [0.0, 0.0, 254.0, 0.0, 0.0, 0.0]
+Renewable floor, empty sets at 2%, extra costs incl. stricter alternatives 85 0 [0.0, 0.0, 5706.0, 0.0, 0.0, 0.0]
+Renewable floor, empty sets at 2%, extra costs incl. stricter alternatives 90 2 [0.0, 5490.0, 5706.0, 5137.0, 5159.0, 5121.0]
+[['Actual', 90, 4, 'PSO@2 | H-HS-SA@2', 58092.0, 'PSO@2 | H-HS-SA@2', 58092.0, 0.0, 0.0], ['Load', 90, 0, 'none', None, 'H-HS-SA@1', 55252.0, 5490.0, 11.03251477030666], ['Load + solar', 90, 1, 'HS@2', 63570.0, 'H-HS-SA@1', 50991.0, 5706.0, 12.600198741305068], ['Load + wind', 90, 1, 'HS@2', 60306.0, 'H-HS-SA@1', 54793.0, 5137.0, 10.345174802642179], ['Load + temperature', 90, 0, 'none', None, 'H-HS-SA@1', 54701.0, 5159.0, 10.413386621452505], ['Load + all', 90, 2, 'SA@2', 58002.0, 'SA@2', 58002.0, 5121.0, 9.684007488511941]]
+Renewable floor, empty sets at 2%, extra costs incl. stricter alternatives 95 4 [3946.0, 5490.0, 10597.0, 5137.0, 5159.0, 5121.0]
+Renewable floor, empty sets at 2%, extra costs incl. stricter alternatives 100 6 [7387.0, 8818.0, 10597.0, 8754.0, 8912.0, 8007.0]
+Achieved loss, sensitivity to 0.9% ceiling [['PV/wind/battery/diesel', 0.9, 3, 'Coati@1', 23464.0, 131.0], ['PV/battery/diesel', 0.9, 3, 'Coati@1', 34714.0, 64.0], ['PV/wind/diesel', 0.9, 2, 'Hippopotamus@0', 26270.0, 1314.0]]
+Values requiring SD reconciliation [['Actual', 'PSO', 114096.43368704634, 39515.5, 'review', 0.0], ['Load', 'PSO', 128640.39351270099, 41758.5, 'review', 0.0], ['Load + solar', 'PSO', 126244.07569100786, 43301.5, 'review', 0.0], ['Load + wind', 'PSO', 124231.90531029314, 33072.5, 'review', 0.0], ['Load + temperature', 'PSO', 100134.8599567808, 44654.5, 'review', 0.0], ['Load + all', 'PSO', 125014.93198240001, 33072.5, 'review', -1.0]]
+Best cost differences between source tables [['Load + all', 'PSO', 125014.93198240001, 33072.5, 'review', -1.0]]
+Gharib and Mohammadbeigi, NPC drop (%) 30.739236004301606
+R15 by outcome [('Life-cycle cost', [6, 0, 0]), ('Unit cost', [6, 0, 0])]
+F101 rounding range (%) 10.845295055821369 11.446740858505555
+Annual thresholds with achieved values (Gupta and Wong) [30, 0, 0]
+Drop R18 and R32 [10, 1, 1]
+Drop R26, R18 and R32 [6, 0, 0]
+Equal shares of mixed records. Design, operation 56.5 54.5
+R32 endpoint savings per delivered energy and threshold multiple [('Actual', 20.972, 6.077), ('Load', 24.113, 6.854), ('Load + solar', 26.588, 7.383), ('Load + wind', 24.001, 6.908), ('Load + temperature', 24.263, 7.331), ('Load + all', 23.401, 6.67)]
+CDO minus HHO at zero, continuous and discrete [-21.7195, 2030.0]
+R26 conflicting storage counts at 1 percent [('CDO', '4', '5'), ('INFO', '5', '4')]
+Update status Counter({'Duplicate': 35, 'Pair not established': 28, 'Scope': 9, 'Include': 8})
+Fixed index check ['F008', 'F023', 'F111', 'F145', 'F153']
+Omissions [['None', 6, 59, 57, 1, 1], ['R09', 5, 53, 51, 1, 1], ['R18', 5, 47, 45, 1, 1], ['R26', 5, 53, 53, 0, 0], ['R32', 5, 35, 33, 1, 1], ['U10', 5, 57, 55, 1, 1], ['U25', 5, 50, 48, 1, 1], ['R26+R32', 4, 29, 29, 0, 0], ['R18+R26+R32', 3, 17, 17, 0, 0], ['R09+R32+U25', 3, 20, 18, 1, 1], ['R18+R26+U10', 3, 39, 39, 0, 0]]
+R09 Endpoint median, min, max -4.408175879272674 -5.001903311762468 -3.163356393662131
+R18 Endpoint median, min, max -7.044805821346268 -7.053097063595581 -7.016259903904287
+R26 Endpoint median, min, max -21.39252416388675 -24.114846771794106 85.81927336714625
+R32 Endpoint median, min, max -27.01343442140059 -29.522923302673487 -24.10696559202187
+U10 Endpoint median, min, max -3.0278365619404224 -3.0278365619404224 -3.0278365619404224
+U25 Endpoint median, min, max -34.588875644771676 -47.315555098531526 -32.7175647353802
+PV/WT/battery/diesel Reduction, fuel difference 34.588875644771676 1296.5600000000002
+PV/battery/diesel Reduction, fuel difference 32.7175647353802 492.41
+WT/battery/diesel Reduction, fuel difference 47.315555098531526 1574.7800000000002
+90% floor prices [['PV/WT/battery/diesel', 1, 90, '3475.11', '1', '3475.11', 96.0, '327.76'], ['PV/WT/battery/diesel', 2, 90, '3250.57', '2', '3250.57', 91.5, '641.04'], ['PV/WT/battery/diesel', 5, 90, '', '2', '3250.57', 91.5, '641.04'], ['PV/battery/diesel', 1, 90, '3974.50', '1', '3974.50', 99.0, '98.33'], ['PV/battery/diesel', 2, 90, '3703.53', '2', '3703.53', 97.9, '192.84'], ['PV/battery/diesel', 5, 90, '3335.52', '5', '3335.52', 93.9, '500.79'], ['WT/battery/diesel', 1, 90, '', '0', '7001.82', 99.8, '38.87'], ['WT/battery/diesel', 2, 90, '', '0', '7001.82', 99.8, '38.87'], ['WT/battery/diesel', 5, 90, '', '0', '7001.82', 99.8, '38.87']]
+U68 cost premium and change in CO2 3.592814371257469 -41.622574955908284
+U47 decreases/ties/increases [29, 0, 1]
+Two-sided conflicts [('Actual', 'PSO', 114163.69), ('Load', 'PSO', 128733.61), ('Load + solar', 'PSO', 126380.55), ('Load + wind', 'PSO', 124321.76), ('Load + temperature', 'PSO', 100284.61), ('Load + all', 'PSO', 125077.72)]
+Floor, no local choices, cheaper earlier design, minima 89 0 2 [58092.0, 53979.0, 50991.0, 54793.0, 50757.0, 53558.0]
+Floor, no local choices, cheaper earlier design, minima 89.9 1 2 [58092.0, 53979.0, 50991.0, 54793.0, 54701.0, 58002.0]
+Floor, no local choices, cheaper earlier design, minima 89.99 1 2 [58092.0, 53979.0, 50991.0, 54793.0, 54701.0, 58002.0]
+Floor, no local choices, cheaper earlier design, minima 90 2 2 [58092.0, 55252.0, 50991.0, 54793.0, 54701.0, 58002.0]
+Floor, no local choices, cheaper earlier design, minima 90.01 2 2 [58092.0, 55252.0, 50991.0, 54793.0, 54701.0, 58002.0]
+Floor, no local choices, cheaper earlier design, minima 90.1 2 2 [58092.0, 55252.0, 50991.0, 54793.0, 54701.0, 58002.0]
+Floor, no local choices, cheaper earlier design, minima 91 2 2 [58092.0, 55252.0, 50991.0, 54793.0, 54701.0, 58002.0]
+Changes without PSO [('Load + all', 89, 53558.0, 58002.0)]
+End of integrated checks
+All searches 245 138 Counter({'Pair not established': 82, 'Scope': 35, 'Include': 20, 'Relative only': 1})
+Matched 0-1 {'R26': 4.875271711003004, 'R09': 4.658194745229438, 'R32': 5.93677631936192, 'U10': 3.0278365619404224, 'U25': 26.686216390122464} {'R26': 21.39252416388675, 'R09': 4.408175879272674, 'R32': 5.93677631936192, 'U10': 3.0278365619404224, 'U25': 26.686216390122464} 4.875271711003004 5.93677631936192
+Matched sensitivity [['None', 5, 4.875271711003004, 5.93677631936192], ['R09', 4, 5.406024015182462, 13.664650241624337], ['R26', 4, 5.2974855322956795, 5.172476099317297], ['R32', 4, 4.766733228116221, 12.900350021579712], ['U10', 4, 5.406024015182462, 13.664650241624337], ['U25', 4, 4.766733228116221, 5.172476099317297], ['R26+R32', 3, 4.658194745229438, 4.408175879272674]]
+Changed classifications [('V40', '9', 'Waste'), ('V40', '11', 'Waste'), ('V40', '13', 'Waste'), ('V63', '14', 'Emissions-Optimal')]
+Djelfa ['All', 2, 0, 0, None, '']
+Djelfa ['All', 2, 90, 0, None, '']
+Djelfa ['All', 27.5, 0, 18, 0.249, 'MOSSA #4 / MOSSA #5']
+Djelfa ['All', 27.5, 90, 18, 0.249, 'MOSSA #4 / MOSSA #5']
+Djelfa ['All', 28, 0, 24, 0.214, 'MOSSA #6 / MOALO #5']
+Djelfa ['All', 28, 90, 19, 0.249, 'MOSSA #4 / MOSSA #5']
+Djelfa ['All', 30, 0, 50, 0.151, 'MOALO #11']
+Djelfa ['All', 30, 90, 19, 0.249, 'MOSSA #4 / MOSSA #5']
+Djelfa ['All', 35, 0, 74, 0.102, 'MOGOA #18']
+Djelfa ['All', 35, 90, 19, 0.249, 'MOSSA #4 / MOSSA #5']
+Djelfa ['All', 40, 0, 80, 0.084, 'MOGOA #20']
+Djelfa ['All', 40, 90, 19, 0.249, 'MOSSA #4 / MOSSA #5']
+Pumping [['Water tanks', '114939', '97434', 15.22981755539895, 16.666666666666664], ['Battery', '287300', '147822', 48.54785938043856, 47.97297297297297], ['Mixed', '168405', '139630', 17.086784834179504, 17.24137931034483]]
+Fuel at 0 to 1 [('U25', 'PV/WT/battery/diesel', '291.94'), ('U25', 'PV/battery/diesel', '89.95'), ('U25', 'WT/battery/diesel', '813.31'), ('V13', 'PV/WT/battery/diesel', '-2790.08'), ('V13', 'PV/battery/diesel', '-2687.76'), ('V13', 'WT/battery/diesel', '-3968.58')]
+Breakpoints [['0.015', 'Balanced A', '345.2', '29.5', 0.0, 4962.962962962963], ['0.015', 'Balanced B', '358.6', '26.8', 4962.962962962963, 9250.0], ['0.015', 'Emissions-Optimal', '395.6', '22.8', 9250.0, None], ['0.020', 'Cost-Optimal', '328.5', '33.6', 0.0, 1932.4324324324325], ['0.020', 'Balanced C', '342.8', '26.2', 1932.4324324324325, 15529.411764705883], ['0.020', 'Emissions-Optimal', '395.6', '22.8', 15529.411764705883, None]]
+All three searches verified. External fuel comparison kept separate.
+RF diagnostic: rounding overlap, no overlap, uncertain 90% eligibility under either recomputation 43 37 0
+Denominator sensitivity [[28, 'printed_RE', 19, Decimal('0.249')], [28, 'reconstructed_RF', 19, Decimal('0.249')], [28, 'generation_share', 22, Decimal('0.245')], [30, 'printed_RE', 19, Decimal('0.249')], [30, 'reconstructed_RF', 19, Decimal('0.249')], [30, 'generation_share', 24, Decimal('0.241')]]
+With Eq. 25 imposed [[28, 'none', 23, Decimal('0.214')], [28, 'printed_RE', 18, Decimal('0.249')], [28, 'reconstructed_RF', 18, Decimal('0.249')], [28, 'generation_share', 21, Decimal('0.245')], [30, 'none', 49, Decimal('0.151')], [30, 'printed_RE', 18, Decimal('0.249')], [30, 'reconstructed_RF', 18, Decimal('0.249')], [30, 'generation_share', 23, Decimal('0.241')]]

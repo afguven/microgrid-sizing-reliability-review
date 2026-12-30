@@ -1,0 +1,30 @@
+subset,record,table,candidate,dominated_by_cost_loss,dominated_by_all_three,stable_two,stable_three
+All,V40,9,Cost,,,1,1
+All,V40,9,Loss,,,1,1
+All,V40,9,Waste,Cost,,1,1
+All,V40,10,Cost,,,1,1
+All,V40,10,Loss,,,1,1
+All,V40,10,Waste,,,1,1
+All,V40,11,Cost,,,1,1
+All,V40,11,Loss,,,1,1
+All,V40,11,Waste,Cost,,1,1
+All,V40,12,Cost,,,1,1
+All,V40,12,Loss,,,1,1
+All,V40,12,Waste,,,1,1
+All,V40,13,Cost,,,1,1
+All,V40,13,Loss,,,1,1
+All,V40,13,Waste,Cost,,1,1
+All,V40,14,Cost,,,1,1
+All,V40,14,Loss,,,1,1
+All,V40,14,Waste,,,1,1
+All,V63,14,Cost-Optimal,,,1,1
+All,V63,14,Reliability-Optimal,,,1,1
+All,V63,14,Emissions-Optimal,Balanced A / Balanced B,,1,1
+All,V63,14,Balanced A,,,1,1
+All,V63,14,Balanced B,,,1,1
+All,V63,14,Balanced C,,,1,1
+V63 without base,V63,14,Reliability-Optimal,,,1,1
+V63 without base,V63,14,Emissions-Optimal,Balanced A / Balanced B,,1,1
+V63 without base,V63,14,Balanced A,,,1,1
+V63 without base,V63,14,Balanced B,,,1,1
+V63 without base,V63,14,Balanced C,,,1,1

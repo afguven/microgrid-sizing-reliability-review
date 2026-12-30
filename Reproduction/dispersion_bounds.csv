@@ -1,0 +1,25 @@
+inputs,method,minimum_population_SD,maximum_printed_SD,result,table3_minus_table2
+Actual,SA,3120.417333199733,11576.5,passes bound,0.0
+Actual,HS,1968.295266572131,4573.5,passes bound,0.0
+Actual,PSO,114096.43368704634,39515.5,review,0.0
+Actual,H-HS-SA,3610.2493556894947,6439.5,passes bound,0.0
+Load,SA,4512.411374227356,11984.5,passes bound,0.0
+Load,HS,1671.4176694174994,4868.5,passes bound,0.0
+Load,PSO,128640.39351270099,41758.5,review,0.0
+Load,H-HS-SA,3065.9737609060035,5693.5,passes bound,0.0
+Load + solar,SA,3608.648074151444,11846.5,passes bound,0.0
+Load + solar,HS,1628.5033241977362,4409.5,passes bound,0.0
+Load + solar,PSO,126244.07569100786,43301.5,review,0.0
+Load + solar,H-HS-SA,1262.290236445502,2992.5,passes bound,0.0
+Load + wind,SA,4178.063789082334,11313.5,passes bound,0.0
+Load + wind,HS,1605.2847418959984,4323.5,passes bound,0.0
+Load + wind,PSO,124231.90531029314,33072.5,review,0.0
+Load + wind,H-HS-SA,3391.0339131303303,6400.5,passes bound,0.0
+Load + temperature,SA,5054.925559318991,13163.5,passes bound,0.0
+Load + temperature,HS,1812.9709573811965,5514.5,passes bound,0.0
+Load + temperature,PSO,100134.8599567808,44654.5,review,0.0
+Load + temperature,H-HS-SA,3199.680769333251,6292.5,passes bound,0.0
+Load + all,SA,5698.800865769246,13779.5,passes bound,0.0
+Load + all,HS,2582.5468645684455,5350.5,passes bound,0.0
+Load + all,PSO,125014.93198240001,33072.5,review,-1.0
+Load + all,H-HS-SA,2555.0048221139705,6047.5,passes bound,0.0

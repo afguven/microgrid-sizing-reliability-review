@@ -1,0 +1,10 @@
+search_id,reference,map_id,source_location,variables,doi_url
+R26,1,F097,Tables 21–22 and Section 5.6.2,PDF pp. 37–39. Nine discrete costs agree. The two storage counts at 1% are reversed in the text relative to Table 22.,https://doi.org/10.1007/s44196-026-01206-1
+R18,8,F041,Tables 3–6,"Annual, net present and levelized costs. University repository article PDF. The review author coauthored this source.",https://doi.org/10.1016/j.prime.2025.101099
+R09,9,,Tables 3–5 and 7,Annual costs and achieved losses by configuration. Summaries of 25 runs kept separate. Publisher article.,https://doi.org/10.3389/fenrg.2024.1496070
+R32,10,F056,Tables 2–4,Publisher pre-proof. Six anomalous particle swarm rows in Table 2 also checked against indexed publisher text. Use Tables 3–4 for design costs.,https://doi.org/10.1016/j.ecmx.2026.102225
+R15,11,,Table 3,Life-cycle and unit costs. Achieved loss for six methods. Publisher PDF.,https://doi.org/10.1002/est2.70511
+R49,12,,Table 4 and first scenario discussion,"MOGWO target, reported loss and net present cost. Publisher PDF. Emissions objective excluded.",https://doi.org/10.1016/j.ecmx.2026.101562
+R03,13,,"Section 4.6, text on Fig. 22","Levelized electricity cost at 5%, 10% and 12%. Article text in public manuscript copy.",https://doi.org/10.1080/14786451.2023.2185866
+R19,14,,"Table 6, discussion in text",Life-cycle and unit costs. Publisher article. Percentage in the narrative conflicts with table arithmetic.,https://doi.org/10.3390/wevj17040180
+R25,7,,Sensitivity analysis,Publisher search excerpt. Approximately 0.01% versus 0.1% loss. Relative change only. Excluded from cost matrix.,https://doi.org/10.1016/j.clet.2025.101101
