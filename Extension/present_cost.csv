@@ -1,0 +1,25 @@
+ID,chemistry,method,cap_percent,NPC_USD,n_PV,n_wind,n_tidal,n_storage,locator
+A007,Lead acid,GA,0,587114,50,1,1,2,Table 5
+A007,Lead acid,GA,2,586114,50,1,1,2,Table 5
+A007,Lead acid,GA,5,584614,50,1,1,2,Table 5
+A007,Lead acid,ACO,0,823411,86,1,1,15,Table 5
+A007,Lead acid,ACO,2,605085,62,1,1,2,Table 5
+A007,Lead acid,ACO,5,567137,55,1,1,3,Table 5
+A007,Lead acid,FA,0,537643,50,1,1,2,Table 5
+A007,Lead acid,FA,2,536643,50,1,1,2,Table 5
+A007,Lead acid,FA,5,535134,50,1,1,2,Table 5
+A007,Lead acid,PSO,0,520139,48,1,1,11,Table 5
+A007,Lead acid,PSO,2,487353,45,1,1,7,Table 5
+A007,Lead acid,PSO,5,484528,44,1,1,8,Table 5
+A007,Li-ion,GA,0,779683,50,1,1,2,Table 6
+A007,Li-ion,GA,2,778683,50,1,1,2,Table 6
+A007,Li-ion,GA,5,777183,50,1,1,2,Table 6
+A007,Li-ion,ACO,0,1003180,96,1,1,3,Table 6
+A007,Li-ion,ACO,2,845750,53,1,1,3,Table 6
+A007,Li-ion,ACO,5,724220,50,1,1,2,Table 6
+A007,Li-ion,FA,0,730234,50,1,1,2,Table 6
+A007,Li-ion,FA,2,729234,50,1,1,2,Table 6
+A007,Li-ion,FA,5,727734,50,1,1,2,Table 6
+A007,Li-ion,PSO,0,704596,21,1,1,4,Table 6
+A007,Li-ion,PSO,2,691021,14,1,1,2,Table 6
+A007,Li-ion,PSO,5,687632,10,1,1,2,Table 6

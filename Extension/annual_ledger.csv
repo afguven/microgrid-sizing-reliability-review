@@ -1,0 +1,107 @@
+record,ref,system,method,cap_pct,cost,loss_pct,reported_status,locator
+R26,1,Discrete hydrogen system,Harris Hawks,0,9661,,unknown,Table 22
+R26,1,Discrete hydrogen system,Harris Hawks,0.5,17952,,unknown,Table 22
+R26,1,Discrete hydrogen system,Harris Hawks,1,17952,,unknown,Table 22
+R26,1,Discrete hydrogen system,CDO,0,11691,,unknown,Table 22
+R26,1,Discrete hydrogen system,CDO,0.5,11219,,unknown,Table 22
+R26,1,Discrete hydrogen system,CDO,1,9190,,unknown,Table 22
+R26,1,Discrete hydrogen system,INFO,0,13444,,unknown,Table 22
+R26,1,Discrete hydrogen system,INFO,0.5,13204,,unknown,Table 22
+R26,1,Discrete hydrogen system,INFO,1,10202,,unknown,Table 22
+R18,8,Grid-connected campus,MFOA,0.5,314260,,unknown,Table 3
+R18,8,Grid-connected campus,MFOA,2,310780,,unknown,Table 4
+R18,8,Grid-connected campus,MFOA,5,303820,,unknown,Table 5
+R18,8,Grid-connected campus,MFOA,10,292140,,unknown,Table 6
+R18,8,Grid-connected campus,WOA,0.5,314270,,unknown,Table 3
+R18,8,Grid-connected campus,WOA,2,310790,,unknown,Table 4
+R18,8,Grid-connected campus,WOA,5,303830,,unknown,Table 5
+R18,8,Grid-connected campus,WOA,10,292220,,unknown,Table 6
+R18,8,Grid-connected campus,FPA,0.5,314430,,unknown,Table 3
+R18,8,Grid-connected campus,FPA,2,310920,,unknown,Table 4
+R18,8,Grid-connected campus,FPA,5,303980,,unknown,Table 5
+R18,8,Grid-connected campus,FPA,10,292260,,unknown,Table 6
+R18,8,Grid-connected campus,GA,0.5,314330,,unknown,Table 3
+R18,8,Grid-connected campus,GA,2,310850,,unknown,Table 4
+R18,8,Grid-connected campus,GA,5,303860,,unknown,Table 5
+R18,8,Grid-connected campus,GA,10,292160,,unknown,Table 6
+R09,9,PV/wind/battery/diesel,Coati,0,24482,0,within,Table 3
+R09,9,PV/wind/battery/diesel,Coati,1,23464,0.86,within,Table 3
+R09,9,PV/wind/battery/diesel,Hippopotamus,0,24473,0,within,Table 3
+R09,9,PV/wind/battery/diesel,Hippopotamus,1,23333,0.99,within,Table 3
+R09,9,PV/battery/diesel,Coati,0,35848,0,within,Table 4
+R09,9,PV/battery/diesel,Coati,1,34714,0.89,within,Table 4
+R09,9,PV/battery/diesel,Hippopotamus,0,35848,0,within,Table 4
+R09,9,PV/battery/diesel,Hippopotamus,1,34650,0.99,within,Table 4
+R09,9,PV/wind/diesel,Coati,0,26271,0,within,Table 5
+R09,9,PV/wind/diesel,Coati,1,25045,0.92,within,Table 5
+R09,9,PV/wind/diesel,Hippopotamus,0,26270,0,within,Table 5
+R09,9,PV/wind/diesel,Hippopotamus,1,24956,0.999,within,Table 5
+R32,10,Actual,H-HS-SA,0,65479,0,within,Table 4
+R32,10,Actual,H-HS-SA,1,62038,0.995,within,Table 4
+R32,10,Actual,H-HS-SA,2,58092,1.9989,within,Table 4
+R32,10,Actual,H-HS-SA,3,53851,2.9984,within,Table 4
+R32,10,Actual,H-HS-SA,4,49694,3.9669,within,Table 4
+R32,10,Load,H-HS-SA,0,58580,0,within,Table 4
+R32,10,Load,H-HS-SA,1,55252,0.9898,within,Table 4
+R32,10,Load,H-HS-SA,2,49762,1.9997,within,Table 4
+R32,10,Load,H-HS-SA,3,45196,2.9937,within,Table 4
+R32,10,Load,H-HS-SA,4,42696,3.9559,within,Table 4
+R32,10,Load + solar,H-HS-SA,0,55882,0,within,Table 4
+R32,10,Load + solar,H-HS-SA,1,50991,0.9937,within,Table 4
+R32,10,Load + solar,H-HS-SA,2,45285,1.9862,within,Table 4
+R32,10,Load + solar,H-HS-SA,3,40798,2.9923,within,Table 4
+R32,10,Load + solar,H-HS-SA,4,39384,3.9985,within,Table 4
+R32,10,Load + wind,H-HS-SA,0,58410,0,within,Table 4
+R32,10,Load + wind,H-HS-SA,1,54793,0.9727,within,Table 4
+R32,10,Load + wind,H-HS-SA,2,49656,1.9653,within,Table 4
+R32,10,Load + wind,H-HS-SA,3,44421,2.9984,within,Table 4
+R32,10,Load + wind,H-HS-SA,4,42658,3.9037,within,Table 4
+R32,10,Load + temperature,H-HS-SA,0,58454,0,within,Table 4
+R32,10,Load + temperature,H-HS-SA,1,54701,0.9808,within,Table 4
+R32,10,Load + temperature,H-HS-SA,2,49542,1.9853,within,Table 4
+R32,10,Load + temperature,H-HS-SA,3,44448,2.9973,within,Table 4
+R32,10,Load + temperature,H-HS-SA,4,42637,3.6911,within,Table 4
+R32,10,Load + all,H-HS-SA,0,60888,0,within,Table 4
+R32,10,Load + all,H-HS-SA,1,58035,0.9807,within,Table 4
+R32,10,Load + all,H-HS-SA,2,52881,1.9859,within,Table 4
+R32,10,Load + all,H-HS-SA,3,48314,2.9973,within,Table 4
+R32,10,Load + all,H-HS-SA,4,44791,3.9634,within,Table 4
+U10,16,PV-wind-battery,EOBMGO,0,36858,,unknown,Table 3 discussion and concluding text
+U10,16,PV-wind-battery,EOBMGO,0.5,36155,,unknown,Table 3 discussion and concluding text
+U10,16,PV-wind-battery,EOBMGO,1,35742,,unknown,Table 3 discussion and concluding text
+U25,15,PV/WT/battery/diesel,MPSO,0,4740.05,0,within,Table 5
+U25,15,PV/WT/battery/diesel,MPSO,1,3475.11,0.9,within,Table 5
+U25,15,PV/WT/battery/diesel,MPSO,2,3250.57,1.96,within,Table 5
+U25,15,PV/WT/battery/diesel,MPSO,5,3100.52,4.84,within,Table 5
+U25,15,PV/battery/diesel,MPSO,0,4957.49,0,within,Table 5
+U25,15,PV/battery/diesel,MPSO,1,3974.50,0.84,within,Table 5
+U25,15,PV/battery/diesel,MPSO,2,3703.53,1.92,within,Table 5
+U25,15,PV/battery/diesel,MPSO,5,3335.52,4.97,within,Table 5
+U25,15,WT/battery/diesel,MPSO,0,7001.82,0,within,Table 5
+U25,15,WT/battery/diesel,MPSO,1,4043.46,0.94,within,Table 5
+U25,15,WT/battery/diesel,MPSO,2,3804.56,1.97,within,Table 5
+U25,15,WT/battery/diesel,MPSO,5,3688.87,2.6,within,Table 5
+R06,82,PV-BAT,ZOA,0,621736.056,0.044030,above,Table 6 row 1
+R06,82,PV-BAT,GWO,0,621741.041,0.044028,above,Table 6 row 2
+R06,82,PV-BAT,ZOA,1,525801.102,0.999892,within,Table 6 row 3
+R06,82,PV-BAT,GWO,1,525807.032,0.999341,within,Table 6 row 4
+R06,82,PV-BAT,ZOA,3,509866.730,2.999854,within,Table 6 row 5
+R06,82,PV-BAT,GWO,3,509869.589,2.999416,within,Table 6 row 6
+R06,82,PV-BAT,ZOA,5,500366.958,4.999998,within,Table 6 row 7
+R06,82,PV-BAT,GWO,5,500372.812,4.998701,within,Table 6 row 8
+R06,82,PV-WT-BAT,ZOA,0,642391.039,0.044600,above,Table 6 row 9
+R06,82,PV-WT-BAT,GWO,0,642392.965,0.044599,above,Table 6 row 10
+R06,82,PV-WT-BAT,ZOA,1,558187.411,0.999994,within,Table 6 row 11
+R06,82,PV-WT-BAT,GWO,1,558188.186,0.999922,within,Table 6 row 12
+R06,82,PV-WT-BAT,ZOA,3,541823.968,2.999842,within,Table 6 row 13
+R06,82,PV-WT-BAT,GWO,3,541825.070,2.999674,within,Table 6 row 14
+R06,82,PV-WT-BAT,ZOA,5,532429.439,4.999952,within,Table 6 row 15
+R06,82,PV-WT-BAT,GWO,5,532430.299,4.999715,within,Table 6 row 16
+R06,82,WT-BAT,ZOA,0,3736436.197,0.149828,above,Table 6 row 17
+R06,82,WT-BAT,GWO,0,3736436.197,0.149859,above,Table 6 row 18
+R06,82,WT-BAT,ZOA,1,3337769.803,0.999819,within,Table 6 row 19
+R06,82,WT-BAT,GWO,1,3337769.803,0.999800,within,Table 6 row 20
+R06,82,WT-BAT,ZOA,3,2743366.169,2.999835,within,Table 6 row 21
+R06,82,WT-BAT,GWO,3,2743366.169,2.999861,within,Table 6 row 22
+R06,82,WT-BAT,ZOA,5,2432601.921,4.999945,within,Table 6 row 23
+R06,82,WT-BAT,GWO,5,2432601.921,4.999941,within,Table 6 row 24

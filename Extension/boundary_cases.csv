@@ -1,0 +1,11 @@
+ID,setting_fraction,solver,population,value,unit,locator
+A017,0,Gurobi,,308141.9,USD/year,Table 7 S5
+A017,0.05,Gurobi,,242830.0,USD/year,Table 7 S5
+A017,0.1,Gurobi,,213619.2,USD/year,Table 7 S5
+A017,0.15,Gurobi,,187591.8,USD/year,Table 7 S5
+A017,0.2,Gurobi,,172221.7,USD/year,Table 7 S5
+A105,0.01,GA,200,10.929,million MAD over lifetime,Table 1
+A105,0.02,GA,140,10.928,million MAD over lifetime,Table 1
+A105,0.03,GA,100,10.921,million MAD over lifetime,Table 1
+A105,0.04,GA,80,10.941,million MAD over lifetime,Table 1
+A105,0.05,GA,40,10.930,million MAD over lifetime,Table 1

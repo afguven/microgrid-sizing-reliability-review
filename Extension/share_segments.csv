@@ -1,0 +1,48 @@
+ref,case,above_pct,through_pct,outcome,local_USD,expanded_USD,saving_USD
+10,Actual,0,91,same,58092,58092,0
+10,Actual,91,93.33,same,59591,59591,0
+10,Actual,93.33,94.7,cheaper,68693,62038,6655
+10,Actual,94.7,96.11,restored,,62038,
+10,Actual,96.11,100,restored,,65479,
+10,Load,0,86.57,same,49762,49762,0
+10,Load,86.57,87.7,same,50304,50304,0
+10,Load,87.7,87.91,same,53979,53979,0
+10,Load,87.91,89.99,same,53979,53979,0
+10,Load,89.99,95.84,restored,,55252,
+10,Load,95.84,100,restored,,58580,
+10,Load + solar,0,73.25,same,45285,45285,0
+10,Load + solar,73.25,76.4,same,45539,45539,0
+10,Load + solar,76.4,81.13,same,45539,45539,0
+10,Load + solar,81.13,93.46,cheaper,63570,50991,12579
+10,Load + solar,93.46,96.09,cheaper,63570,55882,7688
+10,Load + solar,96.09,100,restored,,55882,
+10,Load + wind,0,84.85,same,49656,49656,0
+10,Load + wind,84.85,85.99,same,49656,49656,0
+10,Load + wind,85.99,87.07,same,49960,49960,0
+10,Load + wind,87.07,91.99,cheaper,60306,54793,5513
+10,Load + wind,91.99,95.84,restored,,54793,
+10,Load + wind,95.84,100,restored,,58410,
+10,Load + temperature,0,86.02,same,49542,49542,0
+10,Load + temperature,86.02,87.18,same,50243,50243,0
+10,Load + temperature,87.18,87.58,same,50243,50243,0
+10,Load + temperature,87.58,89.09,same,50757,50757,0
+10,Load + temperature,89.09,95.65,restored,,54701,
+10,Load + temperature,95.65,100,restored,,58454,
+10,Load + all,0,88.63,same,52881,52881,0
+10,Load + all,88.63,89.24,same,53558,53558,0
+10,Load + all,89.24,95.19,same,58002,58002,0
+10,Load + all,95.19,95.45,cheaper,64446,58035,6411
+10,Load + all,95.45,99.57,cheaper,64446,60888,3558
+10,Load + all,99.57,100,restored,,60888,
+15,PV/WT/battery/diesel,0,91.5,same,3250.57,3250.57,0.00
+15,PV/WT/battery/diesel,91.5,96.0,restored,,3475.11,
+15,PV/WT/battery/diesel,96.0,99.6,restored,,4740.05,
+15,PV/WT/battery/diesel,99.6,100,neither,,,
+15,PV/battery/diesel,0,97.9,same,3703.53,3703.53,0.00
+15,PV/battery/diesel,97.9,99,restored,,3974.50,
+15,PV/battery/diesel,99,99.9,restored,,4957.49,
+15,PV/battery/diesel,99.9,100,neither,,,
+15,WT/battery/diesel,0,82,same,3804.56,3804.56,0.00
+15,WT/battery/diesel,82,89,restored,,4043.46,
+15,WT/battery/diesel,89,99.8,restored,,7001.82,
+15,WT/battery/diesel,99.8,100,neither,,,

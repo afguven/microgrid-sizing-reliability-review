@@ -1,0 +1,3 @@
+\b(?:atc|tac|asc|acs|tnac|taec|tasc|tacs|tacc)\b|annual(?:i[sz]ed|ly)?\s+(?:net |total |system |economic |investment |life cycle |ized )*cost|(?:cost[^.,]{0,15}|\$|usd)\s*(?:/|per )\s*(?:year|yr)\b
+lpsp|lols|lolp|lole|loee|un(?:served|met|supplied) (?:energy|load|electric|demand)|loss of (?:load|power supply)|capacity shortage|power supply probability|reliability (?:constraint|level|index|indices)
+(?:(?:different|various|several|varied|variable|varying) (?:values of |levels of )?(?:the )?(?:lpsp|reliability levels|loss of power supply)|lpsp (?:targets|levels|constraints|limits|from|of 0%|of 1%)|(?:[0-9]+(?:\.[0-9]+)?% lpsp)|(?:lpsp|loss of power supply probability) (?:is |was )?(?:varied|increased|decreased|ranging|varies))
